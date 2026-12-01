@@ -1,0 +1,7 @@
+record_id,indicator,year,value,unit,geography,source_id,status
+D01,diabetes_population,1980,108,million_people,worldwide,AA_2017_7743,verified
+D02,diabetes_population,2014,422,million_people,worldwide,AA_2017_7743,verified
+D03,relative_increase,1980_to_2014,4,times,worldwide,AA_2017_7743,approximate
+D04,prevalence_ratio,2017_page_context,1,person_per_11_people,worldwide,AA_2017_7743,as_stated
+D05,diabetes_deaths,2015,1.6,million_deaths,worldwide,AA_2017_7743,verified
+D06,cause_of_death_projection,2030,7,rank,worldwide,AA_2017_7743,projection
