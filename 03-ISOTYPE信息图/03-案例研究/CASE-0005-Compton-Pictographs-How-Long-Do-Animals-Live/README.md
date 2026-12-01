@@ -7,7 +7,7 @@
 - 五大基础信息逻辑唯一主归属：**编目型（C）**
 - 02表现形式辅助标签：单一图表型
 - ISOTYPE判定：**方法级使用／历史原作**，依据图符词汇、明确编码单位或机构档案证据判定。
-- 原作来源：[查看馆藏／研究档案](https://isotyperevisited.org/2012/08/health-knowledge-and-modern-man.php)
+- 原作来源：[多伦多大学Thomas Fisher Rare Book Library馆藏记录](https://fisherdigitus.library.utoronto.ca/document/7925)｜[ISOTYPE Revisited研究档案](https://isotyperevisited.org/2012/08/health-knowledge-and-modern-man.php)
 - 原图状态：**外链，未上传原图文件**。[查看原图](https://isotyperevisited.org/Compton_Animals.jpg)
 
 ## 文件
