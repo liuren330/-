@@ -1,0 +1,4 @@
+record_id,group,symbol_appearance,symbol_unit,unit,source_id,status
+S01,kindergarten_pupils,small_light_grey_pictogram,2000,pupils_per_symbol,Isotype_Revisited_chart_2_51,verified
+S02,schoolchildren_fed_daily,large_dark_grey_pictogram,2000,pupils_per_symbol,Isotype_Revisited_chart_2_51,verified
+S03,chart_year,1927,text,year,Isotype_Revisited_chart_2_51,verified

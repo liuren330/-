@@ -1,0 +1,6 @@
+record_id,record_type,category,symbol_id,symbol_unit,unit,source_id,status
+R01,encoding,wild_or_cultivated_rubber,green_tyre,25000,tonnes_per_symbol,Isotype_Revisited_chart_45,verified
+R02,encoding,recycled_rubber,orange_tyre,25000,tonnes_per_symbol,Isotype_Revisited_chart_45,verified
+R03,geographic_group,Americas,central_axis_left,,region_group,Isotype_Revisited_chart_45,verified
+R04,geographic_group,rest_of_world,central_axis_right,,region_group,Isotype_Revisited_chart_45,verified
+R05,time_scope,development_since_1895,,,,Isotype_Revisited_chart_45,verified

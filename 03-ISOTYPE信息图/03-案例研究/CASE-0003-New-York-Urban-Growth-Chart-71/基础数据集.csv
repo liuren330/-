@@ -1,0 +1,4 @@
+record_id,year,stage,symbol_unit,unit,source_id,status
+NY01,1767,early_settlement,100000,inhabitants_per_figure,David_Rumsey_record,verified
+NY02,1805,beginning_of_expansion,100000,inhabitants_per_figure,David_Rumsey_record,verified
+NY03,1930,modern_city,100000,inhabitants_per_figure,David_Rumsey_record,verified

@@ -1,0 +1,7 @@
+record_id,record_type,field,value,unit,source_id,status
+M01,topic,subject,motor_vehicles_on_the_earth,text,Isotype_Revisited_chart_56,verified
+M02,comparison_group,region,USA,text,Isotype_Revisited_chart_56,verified
+M03,comparison_group,region,rest_of_the_world,text,Isotype_Revisited_chart_56,verified
+M04,visual_encoding,symbol,car_pictogram,text,Isotype_Revisited_chart_56,verified
+M05,quantitative_unit,symbol_unit,2500000,vehicles_per_symbol,Isotype_Revisited_chart_56,verified
+M06,contextual_element,guide_picture,industrial_development_in_USA,text,Isotype_Revisited_chart_56,verified
