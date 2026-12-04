@@ -31,3 +31,15 @@
 ## 新建案例规范（V4）
 
 后续新增案例使用[ISOTYPE专项案例拆解模板](./案例拆解模板.md)，在独立CASE目录内平铺保存概览与馆藏来源、信息转译与基础逻辑、图符词汇与造型语法、图符语义字典；定量作品另建统计数据与单位换算文件。**本规范升级不迁移、不重命名、不改写上述五件既有案例。**
+
+## 新增研究案例（5件，待核验档案）
+
+| 研究编号 | 作品／项目 | 机构／年代 | 研究重点 | 来源 |
+|---|---|---|---|---|
+| ISO-R01 | Gesellschaft und Wirtschaft 图表选例：Housing / Dwellings | Gesellschafts- und Wirtschaftsmuseum，1930 | 居住统计的重复图符计量与分类 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
+| ISO-R02 | Gesellschaft und Wirtschaft 图表选例：Employment | Gesellschafts- und Wirtschaftsmuseum，1930 | 人群类别、图符单位与比例表达 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
+| ISO-R03 | Gesellschaft und Wirtschaft 图表选例：Transport | Gesellschafts- und Wirtschaftsmuseum，1930 | 交通类别的图符语义与比较 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
+| ISO-R04 | Gesellschaft und Wirtschaft 图表选例：Health | Gesellschafts- und Wirtschaftsmuseum，1930 | 社会健康数据的图符化与单位一致性 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
+| ISO-R05 | Isotype Institute educational charts | Isotype Institute，20世纪中期 | ISOTYPE方法在教育传播中的延续与变体 | [Isotype Revisited](https://www.isotyperevisited.org/) |
+
+> 重要状态：上述为新增研究方向登记，来源入口尚未逐件定位到可确认的单张作品／档案号，因此不计入正式案例数量，不作为已验证ISOTYPE原作。必须在找到单件作品记录、原始图像出处及年代证据后，才可转为正式CASE档案。
