@@ -1,0 +1,5 @@
+record_id,region,perceptual_role,visual_attribute,evidence_type
+RUBIN-01,center,figure_or_ground,closed_symmetric_vase_contour,visual_observation
+RUBIN-02,left_negative_space,ground_or_figure,profile_contour,visual_observation
+RUBIN-03,right_negative_space,ground_or_figure,profile_contour,visual_observation
+RUBIN-04,shared_boundary,boundary_ownership,reversible_contour,visual_observation
