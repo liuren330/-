@@ -32,3 +32,15 @@
 - 不将参考作品的主题内容写入风格母版。
 - 不编造作者、年代、模型测试结果或授权状态。
 - 风格资产只控制表现层；不得改变统计数据、图表比例、文字事实或用户指定内容。
+
+## 新增风格参考案例研究登记（5件；尚未生成风格母版）
+
+| 研究编号 | 参考作品／作者 | 可研究的风格维度 | 官方来源 | 当前状态 |
+|---|---|---|---|---|
+| STYLE-R01 | Giorgia Lupi — Data Humanism | 手绘线条、个人化数据符号、叙事注释、色彩节制 | [Accurat](https://www.accurat.it/) | 待选定具体作品并采集图像证据 |
+| STYLE-R02 | Information is Beautiful — David McCandless | 信息分层、色彩编码、密集数据的版面组织 | [Information is Beautiful](https://informationisbeautiful.net/) | 待选定具体作品并拆解 |
+| STYLE-R03 | Reuters Graphics | 新闻图形、地图与图表的编辑性组合、注释系统 | [Reuters Graphics](https://www.reuters.com/graphics/) | 待选定具体项目并拆解 |
+| STYLE-R04 | The Pudding | 互动叙事、滚动讲述、图表与文字节奏 | [The Pudding](https://pudding.cool/) | 待选定具体项目并拆解 |
+| STYLE-R05 | National Geographic Graphics | 地图、科学插画、专题视觉叙事与图例系统 | [National Geographic](https://www.nationalgeographic.com/) | 待选定具体作品并拆解 |
+
+> 状态约束：这五项是风格研究候选，不是已提取的SC风格资产。未完成单件作品选定、参考图证据、八维解析、13+N字段、去内容化清单、风格母版及迁移测试前，不分配SC正式编号、不标记成熟度。
