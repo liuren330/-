@@ -1,0 +1,5 @@
+record_id,visual_layer,encoding,meaning,evidence_status
+MIN-01,route_band,band_width,army_size_change,qualitative_from_published_description
+MIN-02,geographic_path,position,route_and_location,qualitative_from_published_description
+MIN-03,temperature_series,position_on_aligned_scale,temperature_during_retreat,qualitative_from_published_description
+MIN-04,labels,text,place_names_and_context,requires_original_image_transcription
