@@ -32,14 +32,18 @@
 
 后续新增案例使用[ISOTYPE专项案例拆解模板](./案例拆解模板.md)，在独立CASE目录内平铺保存概览与馆藏来源、信息转译与基础逻辑、图符词汇与造型语法、图符语义字典；定量作品另建统计数据与单位换算文件。**本规范升级不迁移、不重命名、不改写上述五件既有案例。**
 
-## 新增研究案例（5件，待核验档案）
 
-| 研究编号 | 作品／项目 | 机构／年代 | 研究重点 | 来源 |
-|---|---|---|---|---|
-| ISO-R01 | Gesellschaft und Wirtschaft 图表选例：Housing / Dwellings | Gesellschafts- und Wirtschaftsmuseum，1930 | 居住统计的重复图符计量与分类 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
-| ISO-R02 | Gesellschaft und Wirtschaft 图表选例：Employment | Gesellschafts- und Wirtschaftsmuseum，1930 | 人群类别、图符单位与比例表达 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
-| ISO-R03 | Gesellschaft und Wirtschaft 图表选例：Transport | Gesellschafts- und Wirtschaftsmuseum，1930 | 交通类别的图符语义与比较 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
-| ISO-R04 | Gesellschaft und Wirtschaft 图表选例：Health | Gesellschafts- und Wirtschaftsmuseum，1930 | 社会健康数据的图符化与单位一致性 | [Gerd Arntz Web Archive](https://www.gerdarntz.org/) |
-| ISO-R05 | Isotype Institute educational charts | Isotype Institute，20世纪中期 | ISOTYPE方法在教育传播中的延续与变体 | [Isotype Revisited](https://www.isotyperevisited.org/) |
+## 新增正式案例索引（CASE-0006—CASE-0010）
 
-> 重要状态：上述为新增研究方向登记，来源入口尚未逐件定位到可确认的单张作品／档案号，因此不计入正式案例数量，不作为已验证ISOTYPE原作。必须在找到单件作品记录、原始图像出处及年代证据后，才可转为正式CASE档案。
+| CASE | 作品 | 核实信息 | 档案 |
+|---|---|---|---|
+| CASE-0006 | Ancient American cultures around 1500 | 图表13；每个人形图符代表250万人 | [档案](./CASE-0006-GW-Chart-13-Ancient-American-Cultures/README.md) |
+| CASE-0007 | US: population | 图表21；每个人形图符代表500万人 | [档案](./CASE-0007-GW-Chart-21-US-Population/README.md) |
+| CASE-0008 | Powers of the Earth | 图表23；每个人形图符代表2500万人 | [档案](./CASE-0008-GW-Chart-23-Powers-of-the-Earth/README.md) |
+| CASE-0009 | Import trade to west and central Europe | 图表32；标题已核实，逐项数据待原图转录 | [档案](./CASE-0009-GW-Chart-32-Import-Trade/README.md) |
+| CASE-0010 | Strikes and lockouts | 图表88；每个拳头图符代表损失的1000万个工作日 | [档案](./CASE-0010-Gesellschaft-und-Wirtschaft-Chart-88-Strikes-and-Lockouts/README.md) |
+
+另有Chart 57 “Development of the railways”，每段代表50,000公里铁路轨道，因仓库既有目录误用CASE-0009编号，已建立唯一编号 **CASE-0011** 的规范档案：[CASE-0011档案](./CASE-0011-Gesellschaft-und-Wirtschaft-Chart-57-Railways/README.md)。旧的重复目录保留原状以避免破坏历史引用，不计为独立案例。
+
+### 重复目录说明
+CASE-0006至0008的长名称目录与短名称目录记录的是相同图表13、21、23；CASE-0009的Chart 57目录与Chart 32目录是不同作品但旧编号冲突。索引统一指向规范目录，旧目录不删除、不覆盖。
