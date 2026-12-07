@@ -31,19 +31,6 @@
 
 **兼容声明：** 本次仅建立04的基础方法文档并更新本目录README，不修改02及其他目录中的任何既有案例、编号、分析文件或数据资产。后续案例分析应由用户明确指定或按项目流程新增，不自动批量改写。
 
-## 新增统计图形应用研究案例（5件）
-
-| 编号 | 案例 | 统计图形 | 官方来源 | 分析重点 |
-|---|---|---|---|---|
-| STAT-R01 | Global CO₂ emissions | 折线图／时间序列 | [Our World in Data](https://ourworldindata.org/grapher/annual-co2-emissions-per-country) | 国家、年份、排放量；累计与年度口径不可混用 |
-| STAT-R02 | World population | 折线图／时间序列 | [Our World in Data](https://ourworldindata.org/grapher/population) | 长期趋势、国家筛选、人口单位 |
-| STAT-R03 | GDP per capita vs life expectancy | 散点／气泡图 | [Gapminder Tools](https://www.gapminder.org/tools/) | x/y变量、气泡面积、颜色分类与时间动画 |
-| STAT-R04 | Global temperature anomaly | 折线图／区间表达 | [NASA GISS](https://data.giss.nasa.gov/gistemp/) | 基准期、异常值定义、时间序列不确定性 |
-| STAT-R05 | World energy mix | 堆叠面积图／堆叠柱状图 | [Our World in Data](https://ourworldindata.org/energy) | 构成比例、总量与份额的差异 |
-
-> 状态说明：本批为可复现数据源与图形任务的研究登记。尚未下载并锁定数据快照、计算字段与图形截图，因此不标记为已完成案例。正式分析需按本目录数据模型逐项记录字段类型、聚合算子、分母、单位、比例尺与版本日期。
-
-
 ## 案例库｜新增五件统计图形应用研究
 
 | 编号 | 研究主题 | 统计图形 | 来源 |
