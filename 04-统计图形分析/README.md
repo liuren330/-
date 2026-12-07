@@ -31,7 +31,7 @@
 
 **兼容声明：** 本次仅建立04的基础方法文档并更新本目录README，不修改02及其他目录中的任何既有案例、编号、分析文件或数据资产。后续案例分析应由用户明确指定或按项目流程新增，不自动批量改写。
 
-## 案例库｜新增五件统计图形应用研究
+## 案例库｜统计图形应用研究（STAT-0001—STAT-0014）
 
 | 编号 | 研究主题 | 统计图形 | 来源 |
 |---|---|---|---|
@@ -40,5 +40,14 @@
 | STAT-0003 | [GDP与预期寿命](./案例库/STAT-0003-GDP-Life-Expectancy/README.md) | 散点图／气泡图 | [Gapminder](https://www.gapminder.org/tools/) |
 | STAT-0004 | [全球地表温度异常](./案例库/STAT-0004-Global-Temperature-Anomaly/README.md) | 折线图 | [NASA GISS](https://data.giss.nasa.gov/gistemp/) |
 | STAT-0005 | [全球能源结构](./案例库/STAT-0005-World-Energy-Mix/README.md) | 堆叠面积图／堆叠柱状图 | [Our World in Data](https://ourworldindata.org/energy) |
+| STAT-0006 | [全球CO₂浓度](./案例库/STAT-0006-Global-CO2-Concentration/README.md) | 时间序列折线图 | [NOAA](https://gml.noaa.gov/ccgg/trends/) |
+| STAT-0007 | [美国人口金字塔](./案例库/STAT-0007-US-Census-Population-Pyramid/README.md) | 人口金字塔／背靠背条形图 | [U.S. Census Bureau](https://www.census.gov/programs-surveys/acs) |
+| STAT-0008 | [全球收入分配](./案例库/STAT-0008-World-Income-Distribution/README.md) | 分布图／分组柱状图 | [World Inequality Database](https://wid.world/data/) |
+| STAT-0009 | [美国COVID-19每日病例](./案例库/STAT-0009-US-COVID-Daily-Cases/README.md) | 时间序列折线图 | [CDC](https://data.cdc.gov/) |
+| STAT-0010 | [USGS地震震级分布](./案例库/STAT-0010-USGS-Earthquake-Magnitude-Distribution/README.md) | 直方图／频数分布 | [USGS](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.csv) |
+| STAT-0011 | [美国国债收益率期限结构](./案例库/STAT-0011-FRED-Treasury-Yield-Curve/README.md) | 多序列折线图／期限结构 | [FRED](https://fred.stlouisfed.org/categories/115) |
+| STAT-0012 | [NOAA海洋尼诺指数](./案例库/STAT-0012-NOAA-ENSO-ONI-Index/README.md) | 时间序列热力矩阵 | [NOAA CPC](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php) |
+| STAT-0013 | [美国CPI分类趋势](./案例库/STAT-0013-BLS-CPI-Category-Trends/README.md) | 多序列折线图／小 multiples | [BLS](https://www.bls.gov/cpi/data.htm) |
+| STAT-0014 | [美国ACS家庭收入分布](./案例库/STAT-0014-US-Census-ACS-Income-Distribution/README.md) | 直方图／分组分布图 | [U.S. Census Bureau](https://data.census.gov/) |
 
-每件档案含README、分析、来源记录、数据字典和CSV结构文件。当前CSV均为待采集结构表，不包含未核实数值。正式案例验收前必须补入源数据快照、访问日期、指标口径、单位、字段来源和复现说明。
+每件案例档案的CSV当前为字段结构模板，除非文件明确包含并记录真实数据快照，否则不得视为已完成数据采集。正式复现须补入源数据快照、访问日期、指标口径、单位、字段来源和复现说明。
