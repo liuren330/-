@@ -2,7 +2,7 @@
 
 按一案一档保存真实案例及其分析说明。只有来源可核实、再发布权限明确时才存公开原图；其他情况保存经核验的官方出处与权利状态说明。
 
-每案采用 `CASE-XXXX-作品名/` 结构，包含 `README.md`、`分析.md`、`基础数据集.csv`、`数据字典.md`、`原图来源.md`。当前正式案例：**2件**。
+每案采用 `CASE-XXXX-作品名/` 结构，包含 `README.md`、`分析.md`、`基础数据集.csv`、`数据字典.md`、`原图来源.md`。当前案例档案：**7件**（CASE-0001—0007）；其中CASE-0001、0002为首批已有案例，CASE-0003—0007为后续新增研究档案。
 
 ## 正式案例索引
 
@@ -25,14 +25,14 @@ Ersan, M. & Önder, B. (2023). “İnfografik Tasarımında Gestalt İlkeleri: D
 
 一个案例可能同时涉及多项原则：只存一套案例材料，在 `01-规则库` 各原则文档的“案例索引”章节中通过CASE ID关联，不重复存放原图。
 
-## 新增研究案例（5件，待作品级核验）
+## 新增案例索引（CASE-0003—CASE-0007）
 
-| 研究编号 | 作品／来源 | 重点原则 | 分析问题 | 来源 |
-|---|---|---|---|---|
-| GST-R01 | Anadolu Agency糖尿病系列信息图（不同于CASE-0001/0002的单张作品待选） | G01 接近律 | 数字、标签与对应图形是否形成清晰分组 | [AA Infographic Archive](https://www.aa.com.tr/tr/info/infografik) |
-| GST-R02 | NYT Upshot数据图表作品选例 | G02 相似律 | 同类数据标记是否以形状/颜色维持类别一致性 | [The New York Times—The Upshot](https://www.nytimes.com/section/upshot) |
-| GST-R03 | NASA科学信息图作品选例 | G03 良好连续律 | 视线是否沿路径、曲线或序列自然推进 | [NASA](https://www.nasa.gov/) |
-| GST-R04 | Information is Beautiful作品选例 | G11 图底关系 | 前景数据与背景装饰是否保持清晰分离 | [Information is Beautiful](https://informationisbeautiful.net/) |
-| GST-R05 | Giorgia Lupi / Dear Data项目选例 | G05 共同区域／G09 对称律（需按单件作品确认） | 手绘编码、区域边界与视觉平衡如何建立分组 | [Dear Data](https://www.dear-data.com/) |
+| CASE ID | 作品 | 主原则 | 档案状态 |
+|---|---|---|---|
+| CASE-0003 | London Underground Map | G03 良好连续律 | 研究档案；需锁定具体历史版本 |
+| CASE-0004 | Olympic Pictograms | G02 相似律 | 研究档案；需指定届次与单套图标 |
+| CASE-0005 | Nightingale's Rose Diagram | G11 图底关系 | 研究档案；需定位馆藏对象与图版 |
+| CASE-0006 | Minard's 1869 Napoleon campaign map | G01 接近律（待原图逐项验证） | 已补齐分析、结构数据、数据字典与来源记录 |
+| CASE-0007 | Rubin's Vase | G11 图底关系 | 已补齐分析、结构数据、数据字典与来源记录 |
 
-> 状态说明：以上是作品来源池与原则研究方向，不是已完成的五件正式案例。每项必须进一步锁定一张具体作品、作者、发布日期、原始页面和对应原则证据；避免把整个网站或系列笼统当作单件案例。
+> 研究档案状态不等于已取得原图授权。CASE-0003至0005需进一步补充具体作品版本/馆藏号；本目录不把机构主页当成单件原图。
