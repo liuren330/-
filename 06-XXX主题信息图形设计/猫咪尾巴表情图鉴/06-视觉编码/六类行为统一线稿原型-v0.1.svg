@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">猫咪六类尾部行为视觉原型 v0.1</title>
+<desc id="desc">六张统一侧视猫体线稿卡片，分别表现静息尾位、竖尾、快速左右甩尾、尾部抽动、尾巴拍打和竖尾颤动。此图为设计示意，不是实拍或测量数据。</desc>
+<defs>
+<style>
+.bg{fill:#f7f6f2}.card{fill:#fff;stroke:#d8d6cf;stroke-width:2}.cat{fill:none;stroke:#30343a;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}.tail{fill:none;stroke:#1f2933;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}.motion{fill:none;stroke:#6b7280;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.impact{fill:none;stroke:#30343a;stroke-width:4;stroke-linecap:round}.h{font:700 25px sans-serif;fill:#20242a}.sub{font:16px sans-serif;fill:#5c626b}.tag{font:700 13px sans-serif;letter-spacing:1px;fill:#68717b}.num{font:700 18px sans-serif;fill:#7b8188}
+</style>
+<g id="catbody">
+<path class="cat" d="M310 190 Q290 155 300 116 Q307 82 340 88 Q372 93 376 126 Q380 148 364 165 Q408 140 468 145 Q530 147 562 180 Q581 200 580 224 Q577 248 547 258 L545 304 M400 252 L392 305 M492 253 L500 305 M330 304 L555 304"/>
+<path class="cat" d="M304 122 Q285 106 280 84 M350 91 Q355 70 371 64"/>
+<path class="cat" d="M324 137 Q332 145 341 137"/>
+<circle cx="350" cy="126" r="4" fill="#30343a"/>
+<path class="cat" d="M300 166 Q280 173 265 183"/>
+</g>
+</defs>
+<rect class="bg" width="1200" height="760"/>
+<!-- card 1 -->
+<g transform="translate(25 25)"><rect class="card" width="365" height="340" rx="16"/><text class="num" x="22" y="32">01</text><text class="h" x="22" y="68">静息 / 中性尾位</text><text class="tag" x="22" y="94">STATE · STATIC</text><use href="#catbody"/><path class="tail" d="M565 210 Q620 224 650 245 Q673 260 696 259"/></g>
+<!-- card 2 -->
+<g transform="translate(417 25)"><rect class="card" width="365" height="340" rx="16"/><text class="num" x="22" y="32">02</text><text class="h" x="22" y="68">竖尾</text><text class="tag" x="22" y="94">STATE · STATIC</text><use href="#catbody"/><path class="tail" d="M565 210 Q602 180 607 130 Q610 100 608 74"/></g>
+<!-- card 3 -->
+<g transform="translate(809 25)"><rect class="card" width="365" height="340" rx="16"/><text class="num" x="22" y="32">03</text><text class="h" x="22" y="68">快速左右甩尾</text><text class="tag" x="22" y="94">EVENT · WHOLE TAIL</text><use href="#catbody"/><path class="tail" d="M565 210 Q612 173 650 207 Q684 240 710 206" opacity=".28"/><path class="tail" d="M565 210 Q614 252 654 226 Q687 203 710 239"/><path class="motion" d="M620 170 Q662 145 696 172 M620 272 Q662 296 698 270"/><path class="motion" d="M688 163 l12 8 -14 6 M689 280 l13 -9 -15 -5"/></g>
+<!-- card 4 -->
+<g transform="translate(25 395)"><rect class="card" width="365" height="340" rx="16"/><text class="num" x="22" y="32">04</text><text class="h" x="22" y="68">尾部抽动</text><text class="tag" x="22" y="94">EVENT · LOCAL / ABRUPT</text><use href="#catbody"/><path class="tail" d="M565 210 Q615 222 656 235 Q672 241 692 225"/><path class="motion" d="M674 202 l9 -12 M688 207 l13 -10 M674 247 l9 12 M691 245 l12 9"/></g>
+<!-- card 5 -->
+<g transform="translate(417 395)"><rect class="card" width="365" height="340" rx="16"/><text class="num" x="22" y="32">05</text><text class="h" x="22" y="68">尾巴拍打</text><text class="tag" x="22" y="94">EVENT · CONTACT REQUIRED</text><use href="#catbody"/><path class="tail" d="M565 210 Q618 240 654 275 Q673 295 697 302"/><path class="impact" d="M680 314 l-12 13 M697 315 l0 17 M713 310 l12 13"/><path class="motion" d="M625 248 l-5 17 M642 265 l-2 17"/></g>
+<!-- card 6 -->
+<g transform="translate(809 395)"><rect class="card" width="365" height="340" rx="16"/><text class="num" x="22" y="32">06</text><text class="h" x="22" y="68">竖尾颤动</text><text class="tag" x="22" y="94">EVENT · UPRIGHT + QUIVER</text><use href="#catbody"/><path class="tail" d="M565 210 Q602 180 607 130 Q610 100 608 74"/><path class="motion" d="M590 110 q-13 -8 0 -17 q13 -8 0 -17 M624 110 q13 -8 0 -17 q-13 -8 0 -17 M590 151 q-13 -8 0 -17 q13 -8 0 -17 M624 151 q13 -8 0 -17 q-13 -8 0 -17"/></g>
+<text class="sub" x="28" y="754">设计示意 v0.1 · 统一侧视比例与尾根基准 · 非实拍、非逐帧重建、非速度/频率测量</text>
+</svg>
