@@ -4,4 +4,4 @@ T-S02,Tail up,竖尾,State,walking,relaxed_vertical_upright,whole_tail,static,fa
 T-E01,Tail whipping,快速左右甩尾,Event,standing_or_walking,tail_moves_side_to_side,whole_tail,rapid_repeated_sweep,false,paired_curved_arrows,tail_twitching,CASE-003
 T-E02,Tail twitching,尾部抽动,Event,standing_or_walking,whole_or_partial_tail,whole_or_local,very_rapid_abrupt_side_or_vertical,false,short_local_vibration_marks,tail_whipping,CASE-004
 T-E03,Tail slapping,尾巴拍打,Event,sitting_or_squatting,tail_strikes_surface,whole_tail,rapid_contact_action,true,arrow_plus_contact_impact,tail_whipping,CASE-005
-T-E04,Tail quiver,竖尾颤动,Event,standing_or_walking,vertical_raised_tail,whole_or_part,rapid_vibration,true_vertical_state_plus_fine_vibration_marks,tail_up,CASE-006
+T-E04,Tail quiver,竖尾颤动,Event,standing_or_walking,vertical_raised_tail,whole_or_part,rapid_vibration,false,vertical_state_plus_fine_vibration_marks,tail_up,CASE-006
