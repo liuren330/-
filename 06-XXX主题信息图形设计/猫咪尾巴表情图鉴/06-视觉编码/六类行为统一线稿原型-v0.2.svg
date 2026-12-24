@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">猫咪六类尾部行为统一线稿原型 v0.2</title>
+<desc id="desc">六张同尺度猫体侧视图，尾根位置统一。分别表达静息尾位、竖尾、全尾左右甩动、尾部局部抽动、尾巴接触地面拍打、竖尾颤动。所有图形均为行为定义的设计示意，不是实拍或测量结果。</desc>
+<defs>
+<style>
+.bg{fill:#f5f4f0}.card{fill:#fff;stroke:#d4d2cb;stroke-width:2}.body{fill:#f0eee8;stroke:#30343a;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.tail{fill:none;stroke:#202a33;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}.motion{fill:none;stroke:#66717b;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.impact{fill:none;stroke:#30343a;stroke-width:3.5;stroke-linecap:round}.ground{stroke:#b9b7b0;stroke-width:2}.title{font:700 23px sans-serif;fill:#20242a}.tag{font:700 12px sans-serif;letter-spacing:1px;fill:#65707a}.note{font:14px sans-serif;fill:#626970}.num{font:700 16px sans-serif;fill:#858b90}
+</style>
+<g id="cat">
+<!-- neutral side-view body; head faces left -->
+<path class="body" d="M82 151 C67 139 60 120 64 99 C68 77 84 65 103 69 C120 73 128 88 125 105 C141 94 161 88 185 91 C212 94 231 111 235 133 C239 151 226 166 207 171 L202 218 L187 218 L183 171 L125 171 L119 218 L104 218 L104 165 C94 164 87 159 82 151 Z"/>
+<path d="M75 91 L66 71 L87 80 M108 73 L117 55 L126 79" fill="#f0eee8" stroke="#30343a" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="91" cy="104" r="3.5" fill="#30343a"/>
+<path d="M66 126 Q54 130 48 125" fill="none" stroke="#30343a" stroke-width="3" stroke-linecap="round"/>
+<!-- fixed tail-root anchor -->
+<circle cx="232" cy="137" r="4" fill="#202a33"/>
+</g>
+</defs>
+<rect class="bg" width="1200" height="800"/>
+<!-- Card 1 -->
+<g transform="translate(24 24)">
+<rect class="card" width="368" height="360" rx="15"/>
+<text class="num" x="20" y="28">01 / STATE</text><text class="title" x="20" y="62">静息 / 中性尾位</text><text class="tag" x="20" y="84">STATIC · WHOLE TAIL</text>
+<use href="#cat" transform="translate(0 35)"/>
+<path class="tail" d="M232 172 Q264 181 287 198 Q306 211 331 207"/>
+<path class="ground" d="M35 292 H335"/>
+<text class="note" x="20" y="329">无动作轨迹；尾部自然放松</text>
+</g>
+<!-- Card 2 -->
+<g transform="translate(416 24)">
+<rect class="card" width="368" height="360" rx="15"/>
+<text class="num" x="20" y="28">02 / STATE</text><text class="title" x="20" y="62">竖尾</text><text class="tag" x="20" y="84">STATIC · UPRIGHT</text>
+<use href="#cat" transform="translate(0 35)"/>
+<path class="tail" d="M232 172 Q260 150 265 119 Q269 91 265 65"/>
+<path class="ground" d="M35 292 H335"/>
+<text class="note" x="20" y="329">竖直抬起；不添加振动符号</text>
+</g>
+<!-- Card 3 -->
+<g transform="translate(808 24)">
+<rect class="card" width="368" height="360" rx="15"/>
+<text class="num" x="20" y="28">03 / EVENT</text><text class="title" x="20" y="62">快速左右甩尾</text><text class="tag" x="20" y="84">WHOLE TAIL · REPEATED SWEEP</text>
+<use href="#cat" transform="translate(0 35)"/>
+<path class="tail" opacity=".24" d="M232 172 Q265 132 300 151 Q321 164 335 148"/>
+<path class="tail" d="M232 172 Q265 211 300 193 Q321 181 335 200"/>
+<path class="motion" d="M278 120 Q308 105 333 124 M278 240 Q308 254 333 236"/>
+<path class="motion" d="M326 116 l9 8 -12 3 M326 244 l10 -8 -12 -3"/>
+<path class="ground" d="M35 292 H335"/>
+<text class="note" x="20" y="329">全尾往复轨迹；不要求接触物体</text>
+</g>
+<!-- Card 4 -->
+<g transform="translate(24 416)">
+<rect class="card" width="368" height="360" rx="15"/>
+<text class="num" x="20" y="28">04 / EVENT</text><text class="title" x="20" y="62">尾部抽动</text><text class="tag" x="20" y="84">LOCAL OR WHOLE · ABRUPT</text>
+<use href="#cat" transform="translate(0 35)"/>
+<path class="tail" d="M232 172 Q267 182 295 194 Q314 201 333 190"/>
+<path class="motion" d="M310 165 l8 -10 M324 169 l10 -9 M309 211 l8 10 M325 207 l11 8"/>
+<path class="ground" d="M35 292 H335"/>
+<text class="note" x="20" y="329">短促突发；振动符号贴近动作部位</text>
+</g>
+<!-- Card 5 -->
+<g transform="translate(416 416)">
+<rect class="card" width="368" height="360" rx="15"/>
+<text class="num" x="20" y="28">05 / EVENT</text><text class="title" x="20" y="62">尾巴拍打</text><text class="tag" x="20" y="84">CONTACT ACTION · SURFACE</text>
+<use href="#cat" transform="translate(0 35)"/>
+<path class="tail" d="M232 172 Q267 198 294 231 Q312 252 333 256"/>
+<path class="ground" d="M35 292 H335"/>
+<path class="impact" d="M315 269 l-10 10 M334 270 l0 15 M350 264 l9 11"/>
+<path class="motion" d="M274 205 l-5 13 M289 222 l-3 13"/>
+<text class="note" x="20" y="329">尾巴必须与地面或物体发生接触</text>
+</g>
+<!-- Card 6 -->
+<g transform="translate(808 416)">
+<rect class="card" width="368" height="360" rx="15"/>
+<text class="num" x="20" y="28">06 / EVENT</text><text class="title" x="20" y="62">竖尾颤动</text><text class="tag" x="20" y="84">UPRIGHT + QUIVER</text>
+<use href="#cat" transform="translate(0 35)"/>
+<path class="tail" d="M232 172 Q260 150 265 119 Q269 91 265 65"/>
+<path class="motion" d="M247 111 q-11 -7 0 -14 q11 -7 0 -14 M282 111 q11 -7 0 -14 q-11 -7 0 -14 M247 147 q-11 -7 0 -14 q11 -7 0 -14 M282 147 q11 -7 0 -14 q-11 -7 0 -14"/>
+<path class="ground" d="M35 292 H335"/>
+<text class="note" x="20" y="329">保持竖直尾位，同时叠加细密振动</text>
+</g>
+</svg>
