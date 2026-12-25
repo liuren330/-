@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="t d">
+<title id="t">猫咪尾巴信号图鉴｜移动阅读 3/3 v0.3</title><desc id="d">情境与证据页，统一移动端01和02的标题、页码、卡片边距与文字层级，补充状态/事件并非情绪分类的说明及情境来源回指。</desc>
+<defs><style>
+.bg{fill:#f4f2ec}.p{fill:#fff;stroke:#d9d6ce;stroke-width:3}.dark{fill:#202a33}.pale{fill:#e5ece8}.tag{font:700 22px sans-serif;letter-spacing:3px;fill:#64716f}.title{font:700 62px sans-serif;fill:#202a33}.head{font:700 36px sans-serif;fill:#202a33}.copy{font:27px sans-serif;fill:#4e5962}.small{font:21px sans-serif;fill:#66717b}.white{font:26px sans-serif;fill:#fff}.whitehead{font:700 36px sans-serif;fill:#fff}.chip{font:700 20px sans-serif;fill:#415a55}
+</style></defs>
+<rect class="bg" width="1080" height="1920"/>
+<text class="tag" x="72" y="90">CAT TAIL SIGNALS / MOBILE GUIDE 03</text><text class="title" x="72" y="190">把尾巴放回情境</text><text class="small" x="76" y="245">03 / CONTEXT &amp; EVIDENCE</text>
+<rect class="pale" x="72" y="300" width="936" height="365" rx="28"/>
+<text class="tag" x="112" y="360">READ THE WHOLE CAT</text><text class="head" x="112" y="425">不要只看尾巴</text>
+<text class="copy" x="112" y="490">同时观察耳朵方向、眼睛与瞳孔、身体高度、</text><text class="copy" x="112" y="540">肌肉张力、毛发、声音、互动对象，以及动作</text><text class="copy" x="112" y="590">发生前后的过程。相同尾位可能出现在不同情境。</text>
+<rect class="p" x="72" y="705" width="936" height="300" rx="28"/>
+<text class="tag" x="112" y="765">INDIVIDUAL DIFFERENCES</text><text class="head" x="112" y="830">先天尾形，不等于当下行为</text>
+<text class="copy" x="112" y="895">自然卷尾、短尾、尾部损伤、长毛遮挡，</text><text class="copy" x="112" y="945">以及拍摄角度，都可能改变可见轮廓。</text>
+<rect class="dark" x="72" y="1045" width="936" height="390" rx="28"/>
+<text class="tag" x="112" y="1110" style="fill:#c4d4ce">EVIDENCE BOUNDARY</text><text class="whitehead" x="112" y="1180">状态 / 事件，不是情绪分类</text>
+<text class="white" x="112" y="1250">文献中的 S / E 表示 State（状态）与</text><text class="white" x="112" y="1300">Event（事件），不是开心、愤怒或害怕。</text>
+<text class="white" x="112" y="1350">这是一份行为阅读图鉴，不是情绪测谎器，</text><text class="white" x="112" y="1395">也不是兽医诊断工具。</text>
+<text class="tag" x="72" y="1515">REFERENCE / CORE SOURCE</text>
+<text class="head" x="72" y="1575">Kappel et al. (2024)</text>
+<text class="copy" x="72" y="1630">Ethogram of the Domestic Cat. Pets, 1(3), 284–314.</text>
+<text class="small" x="72" y="1680">DOI: 10.3390/pets1030021 · Table 1：六类尾部行为定义</text>
+<text class="small" x="72" y="1725">情境补充：Cafazzo &amp; Natoli (2009)；Deputte et al. (2021)；</text>
+<text class="small" x="72" y="1765">Walker et al. (1998)；Van Belle et al. (2024)。</text>
+<text class="small" x="72" y="1820">图中猫体与动作轨迹为自绘示意，不代表实拍、速度或统计。</text>
+<text class="tag" x="72" y="1890">01 尾位状态　/　02 动态动作　/　03 情境与证据</text>
+</svg>
