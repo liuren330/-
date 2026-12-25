@@ -1,0 +1,14 @@
+check_id,scope,criterion,status,evidence,action
+CROSS-001,all,六类行为ID与名称对应,checked,桌面主图v0.5与移动端01/02,保留
+CROSS-002,T-S01,静息尾位不映射固定情绪,checked,桌面主图与移动端01,保留
+CROSS-003,T-S02,竖尾包含行走与松弛不僵直限定,checked,桌面主图与移动端01,保留
+CROSS-004,T-E01,全尾往复箭头不代表量化速度或频率,checked,桌面主图与移动端02,保留
+CROSS-005,T-E02,局部示意不限定为尾尖动作,checked,桌面主图与移动端02,保留
+CROSS-006,T-E03,坐姿或蹲姿且显示接触关系,checked,桌面主图与移动端02,保留并目视接触点
+CROSS-007,T-E04,竖直尾位与振动符号区分静态竖尾,checked,桌面主图与移动端02,保留并检查缩小辨识度
+CROSS-008,移动端03,补充情境来源回指,needs_revision,移动端03目前只列核心文献,补充作者年份或指向桌面完整来源
+CROSS-009,T-E02,快速突然措辞统一,minor,桌面版为快速突然移动端02为非常快速突然,可统一桌面版措辞
+CROSS-010,all,字体回退与中文缺字,not_tested,未进行多系统渲染,人工检查
+CROSS-011,all,文本溢出与图文重叠,not_tested,文本抽取不能证明几何布局无溢出,渲染后目视检查
+CROSS-012,mobile,手机实机与黑白打印,not_tested,无设备实测,输出后测试
+CROSS-013,audience,真实读者理解与误读,not_tested,无参与者数据,后续开展读者测试
