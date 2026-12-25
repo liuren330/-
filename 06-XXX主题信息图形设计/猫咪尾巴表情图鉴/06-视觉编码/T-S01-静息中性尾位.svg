@@ -4,5 +4,5 @@
 <g id="cat"><path class="body" d="M82 151 C67 139 60 120 64 99 C68 77 84 65 103 69 C120 73 128 88 125 105 C141 94 161 88 185 91 C212 94 231 111 235 133 C239 151 226 166 207 171 L202 218 L187 218 L183 171 L125 171 L119 218 L104 218 L104 165 C94 164 87 159 82 151 Z"/><path d="M75 91 L66 71 L87 80 M108 73 L117 55 L126 79" fill="#f0eee8" stroke="#30343a" stroke-width="4" stroke-linejoin="round"/><circle cx="91" cy="104" r="3.5" fill="#30343a"/><path d="M66 126 Q54 130 48 125" fill="none" stroke="#30343a" stroke-width="3" stroke-linecap="round"/><circle cx="232" cy="137" r="4" fill="#202a33"/></g></defs>
 <rect class="bg" width="720" height="480"/><rect class="panel" x="24" y="24" width="672" height="432" rx="18"/>
 <text class="sub" x="52" y="62">T-S01 · STATE · STATIC</text><text class="heading" x="52" y="105">静息 / 中性尾位</text><text class="sub" x="52" y="132">Tail in rest position</text>
-<g transform="translate(120 145) scale(1.35)"><use href="#cat"/><path class="tail" d="M232 137 Q264 146 287 163 Q306 176 331 172"/><path class="ground" d="M25 260 H360"/></g>
+<g transform="translate(120 145) scale(1.35)"><use href="#cat"/><path class="tail" d="M232 137 Q264 146 287 163 Q306 176 331 172"/><path class="ground" d="M25 222 H360"/></g>
 <text class="note" x="52" y="418">无动作轨迹；尾部自然放松</text></svg>
