@@ -6,6 +6,7 @@ on:
       - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/06-视觉编码/*.svg'
       - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/*.svg'
       - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/09-最终测试与验收/读者测试刺激物*.svg'
+      - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/10-课程提交包/**'
       - '.github/workflows/render-cat-tail-previews.yml'
   workflow_dispatch:
 
@@ -70,4 +71,21 @@ jobs:
         with:
           name: cat-tail-full-cjk-rendered-previews
           path: /tmp/cat-tail-preview/*.png
+          if-no-files-found: error
+      - name: Assemble complete course submission package with rendered PNG previews
+        run: |
+          set -euo pipefail
+          ROOT='06-XXX主题信息图形设计/猫咪尾巴表情图鉴'
+          STAGE=/tmp/cat-tail-course-delivery
+          mkdir -p "$STAGE"
+          cp -a "$ROOT/10-课程提交包" "$STAGE/课程提交包"
+          mkdir -p "$STAGE/课程提交包/06-最终完成稿/PNG预览"
+          cp /tmp/cat-tail-preview/*.png "$STAGE/课程提交包/06-最终完成稿/PNG预览/"
+          cd "$STAGE"
+          zip -qr /tmp/猫咪尾巴表情图鉴-课程提交包.zip 课程提交包
+          unzip -l /tmp/猫咪尾巴表情图鉴-课程提交包.zip | tail -n 8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cat-tail-course-submission-package
+          path: /tmp/猫咪尾巴表情图鉴-课程提交包.zip
           if-no-files-found: error
