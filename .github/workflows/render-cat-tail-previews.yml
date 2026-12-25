@@ -5,6 +5,7 @@ on:
     paths:
       - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/06-视觉编码/*.svg'
       - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/*.svg'
+      - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/09-最终测试与验收/读者测试刺激物*.svg'
       - '.github/workflows/render-cat-tail-previews.yml'
   workflow_dispatch:
 
