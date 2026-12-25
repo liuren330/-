@@ -9,7 +9,7 @@ CROSS-007,T-E04,竖直尾位与细颤动符号共同区分普通竖尾,source_ch
 CROSS-008,mobile03,情境来源回指完整,source_checked,移动端03-v0.3列出Cafazzo & Natoli 2009；Deputte et al. 2021；Walker et al. 1998；Van Belle et al. 2024,确认最终导出文本未裁切
 CROSS-009,T-E02,快速突然措辞统一,source_checked,桌面v0.6与移动端02-v0.5均使用非常快速/快速、突然的动作表述,保留定义强度且避免擅自量化
 CROSS-010,all,中文字体回退与缺字,not_tested_on_target_devices,AI渲染使用Noto CJK；SVG源仍采用通用sans-serif,在目标浏览器与设计软件检查
-CROSS-011,all,文本溢出与图文重叠,ai_render_checked,桌面v0.6；移动端01-v0.3；移动端02-v0.5；移动端03-v0.3；矩阵v0.1分别完成PNG预览检查,真实设备显示仍需检查
+CROSS-011,all,文本溢出与图文重叠,ai_render_checked,完整渲染run 51781420441；桌面/三张移动端/矩阵及六张独立资产共11张PNG均完成中文渲染和目视检查,真实设备显示仍需检查
 CROSS-012,mobile,手机实机与黑白打印,not_tested,暂无真实设备及纸张打印证据,最终输出后执行
 CROSS-013,audience,真实读者理解与误读,not_tested,暂无参与者数据,开展独立读者任务测试
 CROSS-014,mobile02-v0.4,实际渲染下图文重叠,issue_fixed,历史问题；移动端02-v0.5已重新布局并完成PNG渲染检查,保留v0.4历史记录不作为交付版
@@ -18,6 +18,7 @@ CROSS-016,mobile02-v0.5,中文字体回退,environment_checked,Noto Sans CJK SC�
 CROSS-017,desktop-and-mobile01,准确版本SVG渲染,ai_render_checked,桌面v0.6与移动端01-v0.3均完成中文PNG渲染,目标设备字体回退与安全区复核
 CROSS-018,mobile03-v0.3,全页文本与卡片边界,ai_render_checked,1080×1920 PNG未见明显裁切或外溢,实机复核深色卡底边及页底导航
 CROSS-019,mobile03-v0.3,页底导航与安全区,needs_device_check,画布内但靠近底边,手机实机确认系统安全区与截图裁切
-CROSS-020,matrix-v0.1,六行矩阵与STATE/EVENT标签,ai_render_checked,矩阵专属Actions run 51779584032的PNG已检查；完整水平标签与六行内容可见,矩阵T-S02定义修订后重新渲染确认
-CROSS-021,matrix-v0.1,T-S02竖尾定义完整性,source_updated_pending_render,新增行走时垂直抬起且姿态松弛不僵直的限定,复渲染后检查文字不溢出
+CROSS-020,matrix-v0.1,六行矩阵与STATE/EVENT标签,ai_render_checked,Actions run 51781420441；artifact 17847230856；矩阵T-S02补充行走/松弛/不僵直限定后重新渲染，六行和完整分组标签可见,真实设备与读者辨识仍待检查
+CROSS-021,matrix-v0.1,T-S02竖尾定义完整性,ai_render_checked,矩阵PNG确认“行走时尾巴垂直抬起，姿态松弛、不僵直”完整显示且未挤出单元格,与真实读者理解再复核
 CROSS-022,all-final,桌面移动端矩阵及独立资产语义一致,source_checked,六类编码名称及关键动作定义逐项比对；矩阵T-S02已按规范补齐限定,真实读者辨识与最终导出复核
+CROSS-023,independent-assets,六张独立SVG插画与说明文字不重叠,ai_render_checked,Actions run 51781420441；artifact 17847230856；六张资产均已渲染检查；统一插画组缩放至1.15并调整位置，修正底部说明文字与猫体腿部相交,后续检查缩略尺寸及目标软件字体回退\n
