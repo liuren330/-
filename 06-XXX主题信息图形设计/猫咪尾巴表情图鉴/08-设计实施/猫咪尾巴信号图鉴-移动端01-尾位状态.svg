@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="t d">
+<title id="t">猫咪尾巴信号图鉴｜移动阅读 1/3</title><desc id="d">移动端第一页：核心阅读原则和两类尾位状态。所有插图均为自绘行为示意。</desc>
+<defs><style>
+.bg{fill:#f4f2ec}.panel{fill:#fff;stroke:#d9d6ce;stroke-width:3}.dark{fill:#202a33}.pale{fill:#e5ece8}.ink{fill:#202a33}.muted{fill:#58636c}.tag{font:700 24px sans-serif;letter-spacing:3px;fill:#64716f}.title{font:700 76px sans-serif;fill:#202a33}.sub{font:34px sans-serif;fill:#4e5962}.head{font:700 42px sans-serif;fill:#202a33}.en{font:24px sans-serif;fill:#66717b}.bodycopy{font:30px sans-serif;fill:#4e5962}.small{font:24px sans-serif;fill:#66717b}.tail{fill:none;stroke:#202a33;stroke-width:17;stroke-linecap:round;stroke-linejoin:round}.cat{fill:#eeece5;stroke:#30343a;stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
+</style><g id="cat"><path class="cat" d="M82 151 C67 139 60 120 64 99 C68 77 84 65 103 69 C120 73 128 88 125 105 C141 94 161 88 185 91 C212 94 231 111 235 133 C239 151 226 166 207 171 L202 218 L187 218 L183 171 L125 171 L119 218 L104 218 L104 165 C94 164 87 159 82 151 Z"/><path d="M75 91 L66 71 L87 80 M108 73 L117 55 L126 79" fill="#eeece5" stroke="#30343a" stroke-width="5"/><circle cx="91" cy="104" r="4" fill="#30343a"/></g></defs>
+<rect class="bg" width="1080" height="1920"/>
+<text class="tag" x="72" y="100">CAT TAIL SIGNALS / MOBILE GUIDE 01</text>
+<text class="title" x="72" y="225">猫咪尾巴</text><text class="title" x="72" y="315">不是情绪字幕</text>
+<text class="sub" x="76" y="390">先描述尾位与动作，再结合全身和情境理解。</text>
+<rect class="pale" x="72" y="465" width="936" height="290" rx="30"/>
+<text class="tag" x="112" y="525">READ THE WHOLE CAT</text><text class="head" x="112" y="600">观察顺序：尾巴 → 身体 → 情境</text>
+<text class="bodycopy" x="112" y="660">耳位 / 眼睛与瞳孔 / 身体高度与肌肉张力</text><text class="bodycopy" x="112" y="710">毛发 / 声音 / 互动对象 / 周围环境</text>
+<text class="small" x="112" y="745">单一尾部线索不能独立构成情绪诊断。</text>
+<text class="tag" x="72" y="850">01 / STATE</text><text class="head" x="72" y="910">尾位状态</text>
+<g transform="translate(72 955)"><rect class="panel" width="936" height="370" rx="28"/><text class="tag" x="40" y="58">T-S01</text><text class="head" x="40" y="125">静息 / 中性尾位</text><text class="en" x="40" y="170">Tail in rest position · STATE</text><g transform="translate(560 130) scale(1.05)"><use href="#cat"/><path class="tail" d="M232 137 Q264 146 287 163 Q306 176 331 172"/></g><text class="bodycopy" x="40" y="275">站立或行走时，尾巴自然伸展，</text><text class="bodycopy" x="40" y="320">与背部延长线大致一致，或向下弯曲。</text></g>
+<g transform="translate(72 1360)"><rect class="panel" width="936" height="430" rx="28"/><text class="tag" x="40" y="58">T-S02</text><text class="head" x="40" y="125">竖尾</text><text class="en" x="40" y="170">Tail up · STATE</text><g transform="translate(560 155) scale(1.05)"><use href="#cat"/><path class="tail" d="M232 137 Q260 115 265 84 Q269 56 265 30"/></g><text class="bodycopy" x="40" y="280">猫行走时，尾巴垂直抬起，姿态松弛、</text><text class="bodycopy" x="40" y="325">不僵直。可能出现在接近、跟随、走开，</text><text class="bodycopy" x="40" y="370">或追随另一只猫 / 人的过程中。</text><text class="small" x="40" y="410">不等于“开心”；要结合互动对象与后续行为。</text></g>
+<text class="small" x="72" y="1860">行为定义依据：Kappel et al., 2024, Table 1。图形为自绘示意。</text></svg>
