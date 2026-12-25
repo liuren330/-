@@ -27,7 +27,7 @@
 <text class="small" x="146" y="696" text-anchor="middle">STATE</text>
 <text class="code" x="230" y="548">T-S01</text><text class="name" x="230" y="588">静息 / 中性尾位</text><text class="en" x="230" y="619">Tail in rest position</text>
 <g transform="translate(540 510) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q264 146 287 163 Q306 176 331 172"/><path class="ground" d="M25 222 H360"/></g>
-<text class="body" x="1000" y="562"><tspan x="1000">尾巴处于自然静息</tspan><tspan x="1000" dy="31">位置，可自然伸展</tspan><tspan x="1000" dy="31">或向下弯曲。</tspan></text>
+<text class="body" x="1000" y="562"><tspan x="1000">站立或行走时，尾巴</tspan><tspan x="1000" dy="31">自然伸展，与背部延长线</tspan><tspan x="1000" dy="31">一致，或向下弯曲。</tspan></text>
 <text class="focus" x="1260" y="565"><tspan x="1260">没有明显动作</tspan><tspan x="1260" dy="29">轨迹。</tspan></text>
 <text class="small" x="1490" y="558"><tspan x="1490">个体尾形不同；</tspan><tspan x="1490" dy="27">静态图只显示</tspan><tspan x="1490" dy="27">姿态。</tspan></text>
 <path class="thin" d="M220 690 V690 M990 500 V690 M1245 500 V690 M1475 500 V690"/>
@@ -72,7 +72,7 @@
 <rect x="202" y="1450" width="1508" height="190" class="panel"/>
 <text class="code" x="230" y="1498">T-E04</text><text class="name" x="230" y="1538">竖尾颤动</text><text class="en" x="230" y="1569">Tail quiver</text>
 <g transform="translate(540 1460) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q260 115 265 84 Q269 56 265 30"/><path class="motion" d="M247 76 q-11 -7 0 -14 q11 -7 0 -14 M282 76 q11 -7 0 -14 q-11 -7 0 -14 M247 112 q-11 -7 0 -14 q11 -7 0 -14 M282 112 q11 -7 0 -14 q-11 -7 0 -14"/></g>
-<text class="body" x="1000" y="1512"><tspan x="1000">尾巴保持竖立，</tspan><tspan x="1000" dy="31">并出现细微快速</tspan><tspan x="1000" dy="31">颤动。</tspan></text>
+<text class="body" x="1000" y="1512"><tspan x="1000">站立或行走时，尾巴</tspan><tspan x="1000" dy="31">竖直抬起并振动。</tspan></text>
 <text class="focus" x="1260" y="1512"><tspan x="1260">竖直尾位</tspan><tspan x="1260" dy="29">＋颤动。</tspan></text>
 <text class="small" x="1490" y="1508"><tspan x="1490">不能与单纯</tspan><tspan x="1490" dy="27">竖尾 T-S02</tspan><tspan x="1490" dy="27">混为一类。</tspan></text>
 <path class="thin" d="M220 1450 V1640 M990 1450 V1640 M1245 1450 V1640 M1475 1450 V1640"/>
