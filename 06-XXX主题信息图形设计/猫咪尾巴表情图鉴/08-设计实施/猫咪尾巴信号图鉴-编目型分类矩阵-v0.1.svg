@@ -36,7 +36,7 @@
 <rect x="202" y="690" width="1508" height="190" class="panel"/>
 <text class="code" x="230" y="738">T-S02</text><text class="name" x="230" y="778">竖尾</text><text class="en" x="230" y="809">Tail up</text>
 <g transform="translate(540 700) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q260 115 265 84 Q269 56 265 30"/><path class="ground" d="M25 222 H360"/></g>
-<text class="body" x="1000" y="752"><tspan x="1000">尾巴向上抬起，</tspan><tspan x="1000" dy="31">形成近垂直尾位。</tspan></text>
+<text class="body" x="1000" y="752"><tspan x="1000">行走时尾巴垂直抬起，</tspan><tspan x="1000" dy="31">姿态松弛、不僵直。</tspan></text>
 <text class="focus" x="1260" y="752"><tspan x="1260">尾位向上，</tspan><tspan x="1260" dy="29">没有颤动符号。</tspan></text>
 <text class="small" x="1490" y="748"><tspan x="1490">竖尾本身不等于</tspan><tspan x="1490" dy="27">某一种确定情绪。</tspan></text>
 <path class="thin" d="M220 690 V880 M990 690 V880 M1245 690 V880 M1475 690 V880"/>
