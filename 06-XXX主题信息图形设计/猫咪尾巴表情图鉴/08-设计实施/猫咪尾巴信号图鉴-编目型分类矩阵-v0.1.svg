@@ -56,7 +56,7 @@
 <rect x="202" y="1070" width="1508" height="190" class="panel"/>
 <text class="code" x="230" y="1118">T-E02</text><text class="name" x="230" y="1158">尾部抽动</text><text class="en" x="230" y="1189">Tail twitching</text>
 <g transform="translate(540 1080) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q267 147 295 159 Q314 166 333 155"/><path class="motion" d="M310 130 l8 -10 M324 134 l10 -9 M309 176 l8 10 M325 172 l11 8"/><path d="M292 144 Q307 132 322 145 M292 178 Q307 190 322 177" fill="none" stroke="#64766e" stroke-width="2.5" stroke-dasharray="4 5"/></g>
-<text class="body" x="1000" y="1132"><tspan x="1000">尾部出现快速、</tspan><tspan x="1000" dy="31">突然的动作，可涉</tspan><tspan x="1000" dy="31">及局部或全尾。</tspan></text>
+<text class="body" x="1000" y="1132"><tspan x="1000">尾部出现快速、</tspan><tspan x="1000" dy="31">突然的动作，</tspan><tspan x="1000" dy="31">可涉及局部或全尾。</tspan></text>
 <text class="focus" x="1260" y="1132"><tspan x="1260">突发、短促；</tspan><tspan x="1260" dy="29">方向可不同。</tspan></text>
 <text class="small" x="1490" y="1128"><tspan x="1490">局部线条只是</tspan><tspan x="1490" dy="27">示意，不限定</tspan><tspan x="1490" dy="27">尾尖动作。</tspan></text>
 <path class="thin" d="M220 1070 V1260 M990 1070 V1260 M1245 1070 V1260 M1475 1070 V1260"/>
