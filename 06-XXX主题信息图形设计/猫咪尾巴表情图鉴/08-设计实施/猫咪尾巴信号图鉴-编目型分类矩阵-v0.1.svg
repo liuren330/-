@@ -47,7 +47,7 @@
 <!-- row 3 -->
 <rect x="202" y="880" width="1508" height="190" class="panel"/>
 <text class="code" x="230" y="928">T-E01</text><text class="name" x="230" y="968">快速左右甩尾</text><text class="en" x="230" y="999">Tail whipping</text>
-<g transform="translate(540 890) scale(.60)"><use href="#cat"/><path class="tail" opacity=".24" d="M232 137 Q265 97 300 116 Q321 129 335 113"/><path class="tail" d="M232 137 Q265 176 300 158 Q321 146 335 165"/><path class="motion" d="M278 85 Q308 70 333 89 M278 205 Q308 219 333 201 M326 81 l9 8 -12 3 M326 209 l10 -8 -12 -3 M300 94 l-9 -8 12 -3 M300 198 l-9 8 12 3"/></g>
+<g transform="translate(540 890) scale(.60)"><use href="#cat"/><path class="tail" opacity=".42" d="M232 137 Q265 97 300 116 Q321 129 335 113"/><path class="tail" d="M232 137 Q265 176 300 158 Q321 146 335 165"/><path class="motion" d="M278 85 Q308 70 333 89 M278 205 Q308 219 333 201 M326 81 l9 8 -12 3 M326 209 l10 -8 -12 -3 M300 94 l-9 -8 12 -3 M300 198 l-9 8 12 3"/></g>
 <text class="body" x="1000" y="942"><tspan x="1000">尾巴在左右方向</tspan><tspan x="1000" dy="31">快速往复摆动。</tspan></text>
 <text class="focus" x="1260" y="942"><tspan x="1260">全尾方向</tspan><tspan x="1260" dy="29">交替。</tspan></text>
 <text class="small" x="1490" y="938"><tspan x="1490">箭头表示方向，</tspan><tspan x="1490" dy="27">不代表测得的</tspan><tspan x="1490" dy="27">速度或频率。</tspan></text>
