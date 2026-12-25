@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="t d">
+<title id="t">尾巴拍打｜坐姿与蹲姿示意变体</title><desc id="d">依据行为定义绘制的坐姿和蹲姿示意，不是实拍或测量；强调尾巴与地面接触关系。</desc>
+<defs><style>
+.bg{fill:#f4f2ec}.panel{fill:#fff;stroke:#d9d6ce;stroke-width:2}.body{fill:#eeece5;stroke:#30343a;stroke-width:6;stroke-linejoin:round;stroke-linecap:round}.tail{fill:none;stroke:#202a33;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}.ground{stroke:#8d9691;stroke-width:3}.motion{fill:none;stroke:#64736f;stroke-width:5;stroke-linecap:round}.head{font:700 28px sans-serif;fill:#202a33}.copy{font:20px sans-serif;fill:#4e5962}.tag{font:700 15px sans-serif;letter-spacing:1px;fill:#64716f}
+</style></defs>
+<rect class="bg" width="900" height="560"/><text class="tag" x="48" y="48">TAIL SLAPPING / POSTURE VARIANTS</text>
+<g transform="translate(35 78)"><rect class="panel" width="400" height="390" rx="20"/><text class="head" x="28" y="52">坐姿示意</text>
+<path class="body" d="M105 250 Q78 218 92 171 Q106 133 148 132 Q182 131 202 161 Q220 185 211 227 L211 302 L183 302 L178 241 L139 241 L132 302 L105 302 Z"/>
+<path class="body" d="M100 166 Q81 147 91 117 Q104 88 137 94 Q166 99 166 128 Q166 150 146 164 Z"/><path d="M101 102 L93 77 L119 93 M144 97 L159 77 L161 108" fill="#eeece5" stroke="#30343a" stroke-width="5"/>
+<path class="tail" d="M207 208 Q245 224 264 273 Q280 313 323 319"/><path class="ground" d="M42 320 H360"/><path class="motion" d="M305 290 l-14 14 M328 287 v20 M348 294 l-8 13"/>
+<circle cx="323" cy="319" r="8" fill="#64736f"/><text class="copy" x="28" y="354">尾端与地面接触</text></g>
+<g transform="translate(465 78)"><rect class="panel" width="400" height="390" rx="20"/><text class="head" x="28" y="52">蹲姿示意</text>
+<path class="body" d="M86 205 Q110 143 190 151 Q260 158 275 222 L255 279 L103 279 Q70 253 86 205 Z"/>
+<path class="body" d="M85 177 Q67 148 83 120 Q103 91 135 102 Q164 113 157 147 Q151 170 127 180 Z"/><path d="M91 109 L81 84 L108 101 M137 105 L153 86 L155 117" fill="#eeece5" stroke="#30343a" stroke-width="5"/>
+<path class="tail" d="M267 220 Q297 244 307 278 Q317 310 351 319"/><path class="ground" d="M42 320 H360"/><path class="motion" d="M332 289 l-14 14 M353 287 v20 M370 294 l-8 13"/>
+<circle cx="351" cy="319" r="8" fill="#64736f"/><text class="copy" x="28" y="354">尾端与地面接触</text></g>
+<text class="copy" x="48" y="510">设计示意：用于说明接触关系；不代表唯一姿态、动作幅度或真实发生频率。</text></svg>
