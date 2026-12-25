@@ -3,6 +3,7 @@ name: Render cat-tail infographic previews
 on:
   push:
     paths:
+      - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/06-视觉编码/*.svg'
       - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/*.svg'
       - '.github/workflows/render-cat-tail-previews.yml'
   workflow_dispatch:
@@ -21,18 +22,48 @@ jobs:
           sudo apt-get install -y librsvg2-bin fonts-noto-cjk fonts-noto-core
           fc-cache -f
           fc-list :lang=zh family | head -20
-      - name: Render desktop and classification matrix
+      - name: Render desktop, mobile, matrix and six behavior assets
         run: |
-          mkdir -p /tmp/cat-tail-preview
+          set -euo pipefail
+          ROOT='06-XXX主题信息图形设计/猫咪尾巴表情图鉴'
+          OUT=/tmp/cat-tail-preview
+          mkdir -p "$OUT"
           rsvg-convert --format=png --width=1400 --height=3200 \
-            '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/猫咪尾巴信号图鉴-信息图修订-v0.6.svg' \
-            --output=/tmp/cat-tail-preview/desktop-v0.6-cjk.png
+            "$ROOT/08-设计实施/猫咪尾巴信号图鉴-信息图修订-v0.6.svg" \
+            --output="$OUT/desktop-v0.6-cjk.png"
           rsvg-convert --format=png --width=1800 --height=2360 \
-            '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/猫咪尾巴信号图鉴-编目型分类矩阵-v0.1.svg' \
-            --output=/tmp/cat-tail-preview/classification-matrix-v0.1-cjk.png
-          file /tmp/cat-tail-preview/*.png
+            "$ROOT/08-设计实施/猫咪尾巴信号图鉴-编目型分类矩阵-v0.1.svg" \
+            --output="$OUT/classification-matrix-v0.1-cjk.png"
+          rsvg-convert --format=png --width=1080 --height=1920 \
+            "$ROOT/08-设计实施/猫咪尾巴信号图鉴-移动端01-尾位状态-v0.3.svg" \
+            --output="$OUT/mobile-01-v0.3-cjk.png"
+          rsvg-convert --format=png --width=1080 --height=1920 \
+            "$ROOT/08-设计实施/猫咪尾巴信号图鉴-移动端02-动态动作-v0.5.svg" \
+            --output="$OUT/mobile-02-v0.5-cjk.png"
+          rsvg-convert --format=png --width=1080 --height=1920 \
+            "$ROOT/08-设计实施/猫咪尾巴信号图鉴-移动端03-情境与证据-v0.3.svg" \
+            --output="$OUT/mobile-03-v0.3-cjk.png"
+          rsvg-convert --format=png --width=720 --height=480 \
+            "$ROOT/06-视觉编码/T-S01-静息中性尾位.svg" \
+            --output="$OUT/asset-T-S01.png"
+          rsvg-convert --format=png --width=720 --height=480 \
+            "$ROOT/06-视觉编码/T-S02-竖尾.svg" \
+            --output="$OUT/asset-T-S02.png"
+          rsvg-convert --format=png --width=720 --height=480 \
+            "$ROOT/06-视觉编码/T-E01-快速左右甩尾-v0.2.svg" \
+            --output="$OUT/asset-T-E01.png"
+          rsvg-convert --format=png --width=720 --height=480 \
+            "$ROOT/06-视觉编码/T-E02-尾部抽动-v0.2.svg" \
+            --output="$OUT/asset-T-E02.png"
+          rsvg-convert --format=png --width=720 --height=480 \
+            "$ROOT/06-视觉编码/T-E03-尾巴拍打-v0.3.svg" \
+            --output="$OUT/asset-T-E03.png"
+          rsvg-convert --format=png --width=720 --height=480 \
+            "$ROOT/06-视觉编码/T-E04-竖尾颤动.svg" \
+            --output="$OUT/asset-T-E04.png"
+          file "$OUT"/*.png
       - uses: actions/upload-artifact@v4
         with:
-          name: cat-tail-cjk-rendered-previews
+          name: cat-tail-full-cjk-rendered-previews
           path: /tmp/cat-tail-preview/*.png
           if-no-files-found: error
