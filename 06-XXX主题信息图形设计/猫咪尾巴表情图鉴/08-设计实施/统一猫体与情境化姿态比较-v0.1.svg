@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">统一猫体与情境化姿态的视觉编码比较</title><desc id="d">设计决策对照图。建议采用统一主图加少数行为专属姿态小图的混合策略。</desc>
+<defs><style>.bg{fill:#f4f2ec}.p{fill:#fff;stroke:#d9d6ce;stroke-width:2}.h{font:700 34px sans-serif;fill:#202a33}.s{font:700 20px sans-serif;fill:#64716f}.c{font:22px sans-serif;fill:#4e5962}.b{font:700 25px sans-serif;fill:#202a33}.line{stroke:#d5d2ca;stroke-width:2}</style></defs>
+<rect class="bg" width="1200" height="760"/><text class="h" x="60" y="80">身体姿态：统一比较 vs 情境表达</text>
+<g transform="translate(60 125)"><rect class="p" width="510" height="390" rx="24"/><text class="b" x="34" y="58">A｜统一猫体</text><text class="s" x="34" y="94">尾部变化更容易横向比较</text>
+<g transform="translate(85 140)"><path d="M40 120 C25 105 20 80 32 55 Q48 28 76 40 Q95 49 91 77 Q115 61 147 68 Q180 75 185 105 L177 150 L153 150 L150 120 L94 120 L90 150 L68 150 L68 117Z" fill="#eeece5" stroke="#30343a" stroke-width="5"/><path d="M182 106 Q225 123 260 137" fill="none" stroke="#202a33" stroke-width="12" stroke-linecap="round"/></g>
+<text class="c" x="34" y="300">优势：身体轮廓稳定，突出尾位差异。</text><text class="c" x="34" y="340">局限：可能弱化坐姿、蹲姿与接触关系。</text></g>
+<g transform="translate(630 125)"><rect class="p" width="510" height="390" rx="24"/><text class="b" x="34" y="58">B｜情境化姿态</text><text class="s" x="34" y="94">动作关系和身体语境更明确</text>
+<g transform="translate(90 140)"><path d="M25 100 Q45 50 115 62 Q170 70 180 130 L160 160 L40 160 Q15 140 25 100Z" fill="#eeece5" stroke="#30343a" stroke-width="5"/><path d="M173 120 Q225 145 250 185" fill="none" stroke="#202a33" stroke-width="12" stroke-linecap="round"/><path d="M35 188 H280" stroke="#8d9691" stroke-width="3"/><circle cx="250" cy="185" r="7" fill="#64736f"/></g>
+<text class="c" x="34" y="300">优势：更清楚呈现拍打时的身体姿势。</text><text class="c" x="34" y="340">局限：姿态差异会干扰尾部横向比较。</text></g>
+<rect x="60" y="555" width="1080" height="145" rx="22" fill="#202a33"/><text x="95" y="610" style="font:700 28px sans-serif;fill:#fff">建议：混合策略</text><text x="95" y="655" style="font:22px sans-serif;fill:#fff">保留统一主图作为比较基准；仅为“尾巴拍打”等强依赖身体—地面关系的行为增加坐姿/蹲姿小图。</text></svg>
