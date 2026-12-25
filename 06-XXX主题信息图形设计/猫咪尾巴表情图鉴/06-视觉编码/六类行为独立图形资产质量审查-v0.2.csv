@@ -1,0 +1,7 @@
+asset_id,version,canvas,viewbox,tail_root_anchor,source_level_check,semantic_element_check,geometric_check,render_720x480,render_360x240,render_180x120,grayscale,monochrome,reader_test,remaining_visual_risk
+T-S01,original,720x480,"0 0 720 480","232,137",passed,static_tail_curve_no_motion,not_applicable,not_tested,not_tested,not_tested,not_tested,not_tested,not_tested,tail_body_or_leg_separation
+T-S02,original,720x480,"0 0 720 480","232,137",passed,upright_tail_no_motion_marks,not_applicable,not_tested,not_tested,not_tested,not_tested,not_tested,not_tested,distinguish_from_T-E04
+T-E01,v0.2,720x480,"0 0 720 480","232,137",passed,whole_tail_dual_path_and_direction_marks,ghost_path_opacity_0.24,not_tested,not_tested,not_tested,not_tested,not_tested,not_tested,ghost_path_misread_as_second_tail
+T-E02,v0.2,720x480,"0 0 720 480","232,137",passed,local_motion_marks_and_dashed_extent_hint,not_applicable,not_tested,not_tested,not_tested,not_tested,not_tested,not_tested,motion_marks_read_as_fur_or_decoration
+T-E03,v0.3,720x480,"0 0 720 480","230,150",passed,sitting_body_contact_point_impact_marks,tail_end_333_221_circle_center_333_221_r8_ground_y224,not_tested,not_tested,not_tested,not_tested,not_tested,not_tested,contact_point_may_read_as_decorative_dot
+T-E04,original,720x480,"0 0 720 480","232,137",passed,upright_tail_with_fine_vibration_paths,not_applicable,not_tested,not_tested,not_tested,not_tested,not_tested,not_tested,vibration_marks_may_merge_at_small_size
