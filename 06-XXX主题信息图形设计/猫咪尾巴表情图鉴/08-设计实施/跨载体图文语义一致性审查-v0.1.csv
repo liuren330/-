@@ -12,3 +12,7 @@ CROSS-010,all,字体回退与中文缺字,not_tested,未进行多系统渲染,�
 CROSS-011,all,文本溢出与图文重叠,not_tested,文本抽取不能证明几何布局无溢出,渲染后目视检查
 CROSS-012,mobile,手机实机与黑白打印,not_tested,无设备实测,输出后测试
 CROSS-013,audience,真实读者理解与误读,not_tested,无参与者数据,后续开展读者测试
+CROSS-014,mobile02-v0.4,实际渲染下图文重叠,issue_found,CairoSVG 1080x1920预览中E01/E02/E03插画与定义行相交,移动插画至右侧并缩小后建立v0.5
+CROSS-015,mobile02-v0.5,图文分区与四类动作符号,render_checked,本地1080x1920及50%/25%灰度/高反差黑白预览,保留并继续做真实设备检查
+CROSS-016,mobile02-v0.5,中文字体回退,environment_checked,Noto Sans CJK SC渲染可显示中文但源文件仍用sans-serif,在目标浏览器/设计软件检查实际回退
+CROSS-017,all-except-mobile02,实际SVG渲染,not_tested,本轮只渲染移动端02,继续渲染桌面主图与移动端01/03
