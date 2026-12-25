@@ -1,20 +1,23 @@
 check_id,scope,criterion,status,evidence,action
-CROSS-001,all,六类行为ID与名称对应,checked,桌面主图v0.5与移动端01/02,保留
-CROSS-002,T-S01,静息尾位不映射固定情绪,checked,桌面主图与移动端01,保留
-CROSS-003,T-S02,竖尾包含行走与松弛不僵直限定,checked,桌面主图与移动端01,保留
-CROSS-004,T-E01,全尾往复箭头不代表量化速度或频率,checked,桌面主图与移动端02,保留
-CROSS-005,T-E02,局部示意不限定为尾尖动作,checked,桌面主图与移动端02,保留
-CROSS-006,T-E03,坐姿或蹲姿且显示接触关系,checked,桌面主图与移动端02,保留并目视接触点
-CROSS-007,T-E04,竖直尾位与振动符号区分静态竖尾,checked,桌面主图与移动端02,保留并检查缩小辨识度
-CROSS-008,移动端03,补充情境来源回指,updated,移动端03 v0.3增加四组作者年份线索,后续检查文字实际渲染与可读性
-CROSS-009,T-E02,快速突然措辞统一,updated,桌面主图v0.6与移动端02 v0.4均为非常快速突然,保持一致
-CROSS-010,all,字体回退与中文缺字,not_tested,未进行多系统渲染,人工检查
-CROSS-011,all,文本溢出与图文重叠,not_tested,文本抽取不能证明几何布局无溢出,渲染后目视检查
-CROSS-012,mobile,手机实机与黑白打印,not_tested,无设备实测,输出后测试
-CROSS-013,audience,真实读者理解与误读,not_tested,无参与者数据,后续开展读者测试
-CROSS-014,mobile02-v0.4,实际渲染下图文重叠,issue_found,CairoSVG 1080x1920预览中E01/E02/E03插画与定义行相交,移动插画至右侧并缩小后建立v0.5
-CROSS-015,mobile02-v0.5,图文分区与四类动作符号,render_checked,本地1080x1920及50%/25%灰度/高反差黑白预览,保留并继续做真实设备检查
-CROSS-016,mobile02-v0.5,中文字体回退,environment_checked,Noto Sans CJK SC渲染可显示中文但源文件仍用sans-serif,在目标浏览器/设计软件检查实际回退
-CROSS-017,desktop-and-mobile01,实际SVG渲染,not_tested,本轮已渲染移动端02与03,继续渲染桌面主图与移动端01
-CROSS-018,mobile03-v0.3,全页文本与卡片边界,render_checked,1080x1920本地渲染未见明显裁切或外溢,保留并在手机实机复核深色卡底边及页底导航
-CROSS-019,mobile03-v0.3,页底导航与安全区,needs_device_check,SVG画布内但靠近底边,手机实机确认系统安全区/截图裁切
+CROSS-001,all-final,六类行为ID与中英文名称对应,source_checked,桌面v0.6；移动端01-v0.3；移动端02-v0.5；矩阵v0.1；六张独立SVG,保持统一编码并在最终导出复核
+CROSS-002,T-S01,静息尾位不映射固定情绪且无动作轨迹,source_checked,桌面v0.6；移动端01-v0.3；矩阵v0.1；T-S01独立资产,最终黑白小尺寸复核
+CROSS-003,T-S02,竖尾为状态且与竖尾颤动区分,source_checked,桌面v0.6；移动端01-v0.3；矩阵v0.1已补充行走/松弛/不僵直限定；T-S02独立资产,复渲染矩阵后核验文字位置
+CROSS-004,T-E01,全尾往复方向不代表量化速度频率或幅度,source_checked,桌面v0.6；移动端02-v0.5；矩阵v0.1；T-E01独立资产,黑白条件下不得依赖淡化轨迹单独传义
+CROSS-005,T-E02,局部示意不限定为尾尖动作且可涉及全尾,source_checked,桌面v0.6；移动端02-v0.5；矩阵v0.1；T-E02独立资产,保持局部短促与全尾可能性并列说明
+CROSS-006,T-E03,坐姿或蹲姿并显示尾部与表面接触,source_checked,桌面v0.6；移动端02-v0.5；矩阵v0.1；T-E03独立资产v0.3,最终检查接触点在小尺寸下仍可辨
+CROSS-007,T-E04,竖直尾位与细颤动符号共同区分普通竖尾,source_checked,桌面v0.6；移动端02-v0.5；矩阵v0.1；T-E04独立资产,与T-S02进行并排辨识测试
+CROSS-008,mobile03,情境来源回指完整,source_checked,移动端03-v0.3列出Cafazzo & Natoli 2009；Deputte et al. 2021；Walker et al. 1998；Van Belle et al. 2024,确认最终导出文本未裁切
+CROSS-009,T-E02,快速突然措辞统一,source_checked,桌面v0.6与移动端02-v0.5均使用非常快速/快速、突然的动作表述,保留定义强度且避免擅自量化
+CROSS-010,all,中文字体回退与缺字,not_tested_on_target_devices,AI渲染使用Noto CJK；SVG源仍采用通用sans-serif,在目标浏览器与设计软件检查
+CROSS-011,all,文本溢出与图文重叠,ai_render_checked,桌面v0.6；移动端01-v0.3；移动端02-v0.5；移动端03-v0.3；矩阵v0.1分别完成PNG预览检查,真实设备显示仍需检查
+CROSS-012,mobile,手机实机与黑白打印,not_tested,暂无真实设备及纸张打印证据,最终输出后执行
+CROSS-013,audience,真实读者理解与误读,not_tested,暂无参与者数据,开展独立读者任务测试
+CROSS-014,mobile02-v0.4,实际渲染下图文重叠,issue_fixed,历史问题；移动端02-v0.5已重新布局并完成PNG渲染检查,保留v0.4历史记录不作为交付版
+CROSS-015,mobile02-v0.5,图文分区与四类动作符号,ai_render_checked,1080×1920及50%/25%灰度/高反差黑白预览,真实设备复核仍待执行
+CROSS-016,mobile02-v0.5,中文字体回退,environment_checked,Noto Sans CJK SC预览可显示中文；源文件仍为sans-serif,目标系统实机检查
+CROSS-017,desktop-and-mobile01,准确版本SVG渲染,ai_render_checked,桌面v0.6与移动端01-v0.3均完成中文PNG渲染,目标设备字体回退与安全区复核
+CROSS-018,mobile03-v0.3,全页文本与卡片边界,ai_render_checked,1080×1920 PNG未见明显裁切或外溢,实机复核深色卡底边及页底导航
+CROSS-019,mobile03-v0.3,页底导航与安全区,needs_device_check,画布内但靠近底边,手机实机确认系统安全区与截图裁切
+CROSS-020,matrix-v0.1,六行矩阵与STATE/EVENT标签,ai_render_checked,矩阵专属Actions run 51779584032的PNG已检查；完整水平标签与六行内容可见,矩阵T-S02定义修订后重新渲染确认
+CROSS-021,matrix-v0.1,T-S02竖尾定义完整性,source_updated_pending_render,新增行走时垂直抬起且姿态松弛不僵直的限定,复渲染后检查文字不溢出
+CROSS-022,all-final,桌面移动端矩阵及独立资产语义一致,source_checked,六类编码名称及关键动作定义逐项比对；矩阵T-S02已按规范补齐限定,真实读者辨识与最终导出复核
