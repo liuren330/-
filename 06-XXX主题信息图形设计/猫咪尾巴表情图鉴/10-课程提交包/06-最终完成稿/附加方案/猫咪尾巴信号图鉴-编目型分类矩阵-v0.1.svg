@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2360" viewBox="0 0 1800 2360" role="img" aria-labelledby="title desc">
+<title id="title">六类猫咪尾部行为｜编目型分类矩阵 v0.1</title>
+<desc id="desc">以六行对照矩阵展示两类尾位状态和四类动态事件。图形为文献定义转译的自绘示意，不是实拍或测量结果。</desc>
+<defs>
+<style>
+.bg{fill:#f3f1eb}.ink{fill:#202b32}.muted{fill:#65716f}.line{stroke:#d5d6cf;stroke-width:2}.thin{stroke:#dfe0d9;stroke-width:1.5}.panel{fill:#fffefa;stroke:#d8d8d0;stroke-width:2}.state{fill:#e5ece7}.event{fill:#e9e9e2}.accent{fill:#536c63}.catbody{fill:#eeece5;stroke:#30383d;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.tail{fill:none;stroke:#202b32;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}.motion{fill:none;stroke:#64766e;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.ground{stroke:#aeb8b2;stroke-width:3}.eyebrow{font:700 19px sans-serif;letter-spacing:3px;fill:#687772}.title{font:700 72px sans-serif;fill:#202b32}.subtitle{font:28px sans-serif;fill:#52605e}.h2{font:700 27px sans-serif;fill:#202b32}.body{font:22px sans-serif;fill:#465451}.small{font:18px sans-serif;fill:#68736f}.tiny{font:16px sans-serif;fill:#74807b}.code{font:700 20px sans-serif;letter-spacing:1px;fill:#65736d}.name{font:700 27px sans-serif;fill:#202b32}.en{font:17px sans-serif;fill:#78817c}.cellhead{font:700 16px sans-serif;letter-spacing:1.5px;fill:#74807b}.focus{font:700 21px sans-serif;fill:#344d44}.white{fill:#fff}.whitehead{font:700 25px sans-serif;fill:#fff}.whitecopy{font:19px sans-serif;fill:#e7ece8}
+</style>
+<g id="cat"><path class="catbody" d="M82 151 C67 139 60 120 64 99 C68 77 84 65 103 69 C120 73 128 88 125 105 C141 94 161 88 185 91 C212 94 231 111 235 133 C239 151 226 166 207 171 L202 218 L187 218 L183 171 L125 171 L119 218 L104 218 L104 165 C94 164 87 159 82 151 Z"/><path d="M75 91 L66 71 L87 80 M108 73 L117 55 L126 79" fill="#eeece5" stroke="#30383d" stroke-width="4" stroke-linejoin="round"/><circle cx="91" cy="104" r="3.5" fill="#30383d"/><path d="M66 126 Q54 130 48 125" fill="none" stroke="#30383d" stroke-width="3" stroke-linecap="round"/></g>
+<g id="catSit"><path class="catbody" d="M82 151 C67 139 60 120 64 99 C68 77 84 65 103 69 C120 73 128 88 125 105 C140 94 158 88 180 91 C205 94 224 108 230 129 C237 151 224 168 205 174 C218 185 225 198 222 216 L194 216 C190 198 178 187 159 184 L132 184 L126 216 L105 216 L109 169 C96 166 87 160 82 151 Z"/><path d="M75 91 L66 71 L87 80 M108 73 L117 55 L126 79" fill="#eeece5" stroke="#30383d" stroke-width="4" stroke-linejoin="round"/><circle cx="91" cy="104" r="3.5" fill="#30383d"/></g>
+</defs>
+<rect class="bg" width="1800" height="2360"/>
+<text class="eyebrow" x="90" y="82">CAT TAIL BEHAVIOR / FIELD GUIDE</text>
+<text class="title" x="90" y="175">六类猫咪尾部行为</text>
+<text class="subtitle" x="94" y="228">编目型分类矩阵｜先描述尾位与动作，再结合身体线索和具体情境阅读。</text>
+<rect x="90" y="270" width="1620" height="116" rx="18" class="state"/>
+<text class="eyebrow" x="125" y="312">READ THE WHOLE CAT</text>
+<text class="h2" x="125" y="354">看尾位 → 看动作 → 看身体与情境</text>
+<text class="body" x="790" y="334">耳位、眼睛/瞳孔、身体姿态、肌肉张力、毛发、声音、互动对象</text>
+<text class="small" x="790" y="365">STATE / EVENT 是行为组织标签，不是情绪分类。</text>
+
+<rect x="90" y="420" width="1620" height="70" rx="12" fill="#202b32"/>
+<text class="cellhead white" x="130" y="463">分类</text><text class="cellhead white" x="260" y="463">编码 / 行为名称</text><text class="cellhead white" x="650" y="463">尾部姿态与动作示意</text><text class="cellhead white" x="1000" y="463">可观察动作</text><text class="cellhead white" x="1260" y="463">识别重点</text><text class="cellhead white" x="1490" y="463">解释边界</text>
+
+<!-- row 1 -->
+<rect x="202" y="500" width="1508" height="190" class="panel"/>
+<rect x="90" y="500" width="112" height="380" rx="10" class="state"/>
+<text class="small" x="146" y="696" text-anchor="middle">STATE</text>
+<text class="code" x="230" y="548">T-S01</text><text class="name" x="230" y="588">静息 / 中性尾位</text><text class="en" x="230" y="619">Tail in rest position</text>
+<g transform="translate(540 510) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q264 146 287 163 Q306 176 331 172"/><path class="ground" d="M25 222 H360"/></g>
+<text class="body" x="1000" y="562"><tspan x="1000">站立或行走时，尾巴</tspan><tspan x="1000" dy="31">自然伸展，与背部延长线</tspan><tspan x="1000" dy="31">一致，或向下弯曲。</tspan></text>
+<text class="focus" x="1260" y="565"><tspan x="1260">没有明显动作</tspan><tspan x="1260" dy="29">轨迹。</tspan></text>
+<text class="small" x="1490" y="558"><tspan x="1490">个体尾形不同；</tspan><tspan x="1490" dy="27">静态图只显示</tspan><tspan x="1490" dy="27">姿态。</tspan></text>
+<path class="thin" d="M220 690 V690 M990 500 V690 M1245 500 V690 M1475 500 V690"/>
+
+<!-- row 2 -->
+<rect x="202" y="690" width="1508" height="190" class="panel"/>
+<text class="code" x="230" y="738">T-S02</text><text class="name" x="230" y="778">竖尾</text><text class="en" x="230" y="809">Tail up</text>
+<g transform="translate(540 700) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q260 115 265 84 Q269 56 265 30"/><path class="ground" d="M25 222 H360"/></g>
+<text class="body" x="1000" y="752"><tspan x="1000">行走时尾巴垂直抬起，</tspan><tspan x="1000" dy="31">姿态松弛、不僵直。</tspan></text>
+<text class="focus" x="1260" y="752"><tspan x="1260">尾位向上，</tspan><tspan x="1260" dy="29">没有颤动符号。</tspan></text>
+<text class="small" x="1490" y="748"><tspan x="1490">竖尾本身不等于</tspan><tspan x="1490" dy="27">某一种确定情绪。</tspan></text>
+<path class="thin" d="M220 690 V880 M990 690 V880 M1245 690 V880 M1475 690 V880"/>
+
+<!-- event group label -->
+<rect x="90" y="880" width="112" height="760" rx="10" class="event"/>
+<text class="small" x="146" y="1290" text-anchor="middle">EVENT</text>
+<!-- row 3 -->
+<rect x="202" y="880" width="1508" height="190" class="panel"/>
+<text class="code" x="230" y="928">T-E01</text><text class="name" x="230" y="968">快速左右甩尾</text><text class="en" x="230" y="999">Tail whipping</text>
+<g transform="translate(540 890) scale(.60)"><use href="#cat"/><path class="tail" opacity=".42" d="M232 137 Q265 97 300 116 Q321 129 335 113"/><path class="tail" d="M232 137 Q265 176 300 158 Q321 146 335 165"/><path class="motion" d="M278 85 Q308 70 333 89 M278 205 Q308 219 333 201 M326 81 l9 8 -12 3 M326 209 l10 -8 -12 -3 M300 94 l-9 -8 12 -3 M300 198 l-9 8 12 3"/></g>
+<text class="body" x="1000" y="942"><tspan x="1000">尾巴在左右方向</tspan><tspan x="1000" dy="31">快速往复摆动。</tspan></text>
+<text class="focus" x="1260" y="942"><tspan x="1260">全尾方向</tspan><tspan x="1260" dy="29">交替。</tspan></text>
+<text class="small" x="1490" y="938"><tspan x="1490">箭头表示方向，</tspan><tspan x="1490" dy="27">不代表测得的</tspan><tspan x="1490" dy="27">速度或频率。</tspan></text>
+<path class="thin" d="M220 880 V1070 M990 880 V1070 M1245 880 V1070 M1475 880 V1070"/>
+<!-- row 4 -->
+<rect x="202" y="1070" width="1508" height="190" class="panel"/>
+<text class="code" x="230" y="1118">T-E02</text><text class="name" x="230" y="1158">尾部抽动</text><text class="en" x="230" y="1189">Tail twitching</text>
+<g transform="translate(540 1080) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q267 147 295 159 Q314 166 333 155"/><path class="motion" d="M310 130 l8 -10 M324 134 l10 -9 M309 176 l8 10 M325 172 l11 8"/><path d="M292 144 Q307 132 322 145 M292 178 Q307 190 322 177" fill="none" stroke="#64766e" stroke-width="2.5" stroke-dasharray="4 5"/></g>
+<text class="body" x="1000" y="1132"><tspan x="1000">尾部出现快速、</tspan><tspan x="1000" dy="31">突然的动作，</tspan><tspan x="1000" dy="31">可涉及局部或全尾。</tspan></text>
+<text class="focus" x="1260" y="1132"><tspan x="1260">突发、短促；</tspan><tspan x="1260" dy="29">方向可不同。</tspan></text>
+<text class="small" x="1490" y="1128"><tspan x="1490">局部线条只是</tspan><tspan x="1490" dy="27">示意，不限定</tspan><tspan x="1490" dy="27">尾尖动作。</tspan></text>
+<path class="thin" d="M220 1070 V1260 M990 1070 V1260 M1245 1070 V1260 M1475 1070 V1260"/>
+<!-- row 5 -->
+<rect x="202" y="1260" width="1508" height="190" class="panel"/>
+<text class="code" x="230" y="1308">T-E03</text><text class="name" x="230" y="1348">尾巴拍打</text><text class="en" x="230" y="1379">Tail slapping</text>
+<g transform="translate(540 1270) scale(.60)"><use href="#catSit"/><path class="tail" d="M230 150 Q264 170 294 197 Q314 218 333 221"/><path class="ground" d="M35 224 H350"/><circle cx="333" cy="221" r="8" fill="#e5ece7" stroke="#64766e" stroke-width="3"/><path class="motion" d="M315 204 l-10 10 M334 204 v15 M350 198 l9 11 M274 170 l-5 13 M289 187 l-3 13"/></g>
+<text class="body" x="1000" y="1322"><tspan x="1000">坐姿或蹲姿时，</tspan><tspan x="1000" dy="31">尾巴快速拍打</tspan><tspan x="1000" dy="31">地面或物体。</tspan></text>
+<text class="focus" x="1260" y="1322"><tspan x="1260">尾部与表面</tspan><tspan x="1260" dy="29">明确接触。</tspan></text>
+<text class="small" x="1490" y="1318"><tspan x="1490">坐姿/蹲姿及</tspan><tspan x="1490" dy="27">接触点是关键；</tspan><tspan x="1490" dy="27">不是悬空摆动。</tspan></text>
+<path class="thin" d="M220 1260 V1450 M990 1260 V1450 M1245 1260 V1450 M1475 1260 V1450"/>
+<!-- row 6 -->
+<rect x="202" y="1450" width="1508" height="190" class="panel"/>
+<text class="code" x="230" y="1498">T-E04</text><text class="name" x="230" y="1538">竖尾颤动</text><text class="en" x="230" y="1569">Tail quiver</text>
+<g transform="translate(540 1460) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q260 115 265 84 Q269 56 265 30"/><path class="motion" d="M247 76 q-11 -7 0 -14 q11 -7 0 -14 M282 76 q11 -7 0 -14 q-11 -7 0 -14 M247 112 q-11 -7 0 -14 q11 -7 0 -14 M282 112 q11 -7 0 -14 q-11 -7 0 -14"/></g>
+<text class="body" x="1000" y="1512"><tspan x="1000">站立或行走时，尾巴</tspan><tspan x="1000" dy="31">竖直抬起并振动。</tspan></text>
+<text class="focus" x="1260" y="1512"><tspan x="1260">竖直尾位</tspan><tspan x="1260" dy="29">＋颤动。</tspan></text>
+<text class="small" x="1490" y="1508"><tspan x="1490">不能与单纯</tspan><tspan x="1490" dy="27">竖尾 T-S02</tspan><tspan x="1490" dy="27">混为一类。</tspan></text>
+<path class="thin" d="M220 1450 V1640 M990 1450 V1640 M1245 1450 V1640 M1475 1450 V1640"/>
+
+<text class="eyebrow" x="90" y="1710">KEY DIFFERENCES / QUICK COMPARISON</text>
+<rect x="90" y="1740" width="790" height="170" rx="18" class="state"/>
+<text class="h2" x="125" y="1788">竖尾 vs 竖尾颤动</text>
+<text class="body" x="125" y="1832">T-S02：只有竖直尾位</text><text class="body" x="125" y="1868">T-E04：竖直尾位 + 可见颤动</text>
+<rect x="920" y="1740" width="790" height="170" rx="18" class="event"/>
+<text class="h2" x="955" y="1788">左右甩尾 vs 尾部抽动</text>
+<text class="body" x="955" y="1832">T-E01：强调全尾左右往复</text><text class="body" x="955" y="1868">T-E02：强调快速、突然，可局部或全尾</text>
+
+<rect x="90" y="1950" width="1620" height="220" rx="20" class="ink"/>
+<text class="eyebrow" x="130" y="1995" style="fill:#c4d1ca">READING LIMITS / EVIDENCE</text>
+<text class="whitehead" x="130" y="2040">尾巴提供行为线索，不单独构成情绪判断。</text>
+<text class="whitecopy" x="130" y="2085">结合耳位、眼睛/瞳孔、身体姿态、肌肉张力、毛发、声音、互动对象与情境。</text>
+<text class="whitecopy" x="130" y="2125">静态照片不能证明速度、频率或持续时间；自然尾形、尾长、尾伤、遮挡和视角也会影响识别。</text>
+<text class="small" x="90" y="2220">来源：Kappel, I. et al. (2024). “Ethogram of the Domestic Cat.” Pets, 1(3), 284–314. Table 1. DOI: 10.3390/pets1030021.</text>
+<text class="tiny" x="90" y="2260">所有猫体与动作轨迹均为文献定义转译的自绘示意，不是实拍、测量、行为频率或情绪诊断。矩阵版 v0.1 · 编目型主逻辑 / 分类矩阵版式</text>
+<text class="tiny" x="90" y="2300">STATE = 尾位状态；EVENT = 动态事件。分组用于组织行为条目，不表示情绪类别或发生先后顺序。</text>
+</svg>
