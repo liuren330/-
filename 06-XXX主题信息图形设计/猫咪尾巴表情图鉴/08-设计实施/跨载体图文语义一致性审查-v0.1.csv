@@ -15,4 +15,6 @@ CROSS-013,audience,真实读者理解与误读,not_tested,无参与者数据,后
 CROSS-014,mobile02-v0.4,实际渲染下图文重叠,issue_found,CairoSVG 1080x1920预览中E01/E02/E03插画与定义行相交,移动插画至右侧并缩小后建立v0.5
 CROSS-015,mobile02-v0.5,图文分区与四类动作符号,render_checked,本地1080x1920及50%/25%灰度/高反差黑白预览,保留并继续做真实设备检查
 CROSS-016,mobile02-v0.5,中文字体回退,environment_checked,Noto Sans CJK SC渲染可显示中文但源文件仍用sans-serif,在目标浏览器/设计软件检查实际回退
-CROSS-017,all-except-mobile02,实际SVG渲染,not_tested,本轮只渲染移动端02,继续渲染桌面主图与移动端01/03
+CROSS-017,desktop-and-mobile01,实际SVG渲染,not_tested,本轮已渲染移动端02与03,继续渲染桌面主图与移动端01
+CROSS-018,mobile03-v0.3,全页文本与卡片边界,render_checked,1080x1920本地渲染未见明显裁切或外溢,保留并在手机实机复核深色卡底边及页底导航
+CROSS-019,mobile03-v0.3,页底导航与安全区,needs_device_check,SVG画布内但靠近底边,手机实机确认系统安全区/截图裁切
