@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2600" viewBox="0 0 1400 2600" role="img" aria-labelledby="title desc">
+<title id="title">猫咪尾巴信号图鉴 v0.2｜六类尾部行为与情境阅读</title>
+<desc id="desc">纵向信息图修订稿。六类尾部行为按照文献状态与事件分组，并补充全身信号、情境解释、个体形态差异和证据边界。所有猫体图形为文献定义转译的设计示意，不是实拍或测量结果。</desc>
+<defs><style>
+.bg{fill:#f4f2ec}.panel{fill:#fff;stroke:#d9d6ce;stroke-width:2}.dark{fill:#202a33}.pale{fill:#e5ece8}.soft{fill:#eeece5}.rule{stroke:#d5d2ca;stroke-width:2}.tail{fill:none;stroke:#202a33;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}.body{fill:#eeece5;stroke:#30343a;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.motion{fill:none;stroke:#64736f;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.label{font:700 17px sans-serif;letter-spacing:2px;fill:#64716f}.title{font:700 76px sans-serif;fill:#202a33}.subtitle{font:26px sans-serif;fill:#4e5962}.section{font:700 34px sans-serif;fill:#202a33}.cardtitle{font:700 29px sans-serif;fill:#202a33}.en{font:18px sans-serif;fill:#66717b}.copy{font:21px sans-serif;fill:#4e5962}.small{font:17px sans-serif;fill:#66717b}.white{fill:#fff}.whitecopy{font:21px sans-serif;fill:#fff}.whitehead{font:700 29px sans-serif;fill:#fff}.num{font:700 20px sans-serif;fill:#64716f}.chip{fill:#e5ece8}.chiptext{font:700 15px sans-serif;letter-spacing:1px;fill:#415a55}
+</style>
+<g id="cat"><path class="body" d="M82 151 C67 139 60 120 64 99 C68 77 84 65 103 69 C120 73 128 88 125 105 C141 94 161 88 185 91 C212 94 231 111 235 133 C239 151 226 166 207 171 L202 218 L187 218 L183 171 L125 171 L119 218 L104 218 L104 165 C94 164 87 159 82 151 Z"/><path d="M75 91 L66 71 L87 80 M108 73 L117 55 L126 79" fill="#eeece5" stroke="#30343a" stroke-width="4" stroke-linejoin="round"/><circle cx="91" cy="104" r="3.5" fill="#30343a"/><path d="M66 126 Q54 130 48 125" fill="none" stroke="#30343a" stroke-width="3" stroke-linecap="round"/><circle cx="232" cy="137" r="4" fill="#202a33"/></g>
+</defs>
+<rect class="bg" width="1400" height="2600"/>
+<text class="label" x="90" y="90">CAT TAIL SIGNALS / VISUAL FIELD GUIDE</text>
+<text class="title" x="90" y="190">猫咪尾巴</text><text class="title" x="90" y="278">不是情绪字幕</text>
+<text class="subtitle" x="95" y="345">六类可观察行为：先描述尾位与动作，再把它放回全身和情境中理解。</text>
+<rect class="pale" x="90" y="405" width="1220" height="205" rx="26"/>
+<text class="label" x="130" y="455">READ THE WHOLE CAT</text>
+<text class="section" x="130" y="515">观察顺序：尾巴 → 身体 → 情境</text>
+<text class="copy" x="130" y="560">耳朵方向 / 眼睛与瞳孔 / 身体高度与肌肉张力 / 毛发 / 声音 / 互动对象</text>
+<text class="small" x="130" y="590">单一尾部线索不能独立构成情绪诊断。</text>
+
+<text class="label" x="90" y="700">01 / STATE</text><text class="section" x="90" y="750">尾位状态</text>
+<text class="small" x="90" y="785">描述尾巴处于什么位置；静态尾位不等于固定情绪。</text>
+<!-- state card 1 -->
+<g transform="translate(90 825)"><rect class="panel" width="590" height="325" rx="22"/><text class="num" x="30" y="42">T-S01</text><text class="cardtitle" x="30" y="88">静息 / 中性尾位</text><text class="en" x="30" y="119">Tail in rest position · STATE</text><g transform="translate(60 130) scale(1.25)"><use href="#cat"/><path class="tail" d="M232 137 Q264 146 287 163 Q306 176 331 172"/></g><text class="copy" x="30" y="288">自然伸展，与背部延长线大致一致，</text><text class="copy" x="30" y="316">或向下弯曲；没有明显动作轨迹。</text></g>
+<!-- state card 2 -->
+<g transform="translate(720 825)"><rect class="panel" width="590" height="325" rx="22"/><text class="num" x="30" y="42">T-S02</text><text class="cardtitle" x="30" y="88">竖尾</text><text class="en" x="30" y="119">Tail up · STATE</text><g transform="translate(60 130) scale(1.25)"><use href="#cat"/><path class="tail" d="M232 137 Q260 115 265 84 Q269 56 265 30"/></g><text class="copy" x="30" y="288">行走时尾巴松弛竖起；注意它是否</text><text class="copy" x="30" y="316">伴随接近、问候或其他互动信号。</text></g>
+
+<text class="label" x="90" y="1240">02 / EVENT</text><text class="section" x="90" y="1290">动态动作</text>
+<text class="small" x="90" y="1325">动作要看运动范围、突发性、接触关系与尾部当下位置。</text>
+<!-- event 1 -->
+<g transform="translate(90 1365)"><rect class="panel" width="590" height="325" rx="22"/><text class="num" x="30" y="42">T-E01</text><text class="cardtitle" x="30" y="88">快速左右甩尾</text><text class="en" x="30" y="119">Tail whipping · EVENT</text><g transform="translate(60 130) scale(1.25)"><use href="#cat"/><path class="tail" opacity=".25" d="M232 137 Q265 97 300 116 Q321 129 335 113"/><path class="tail" d="M232 137 Q265 176 300 158 Q321 146 335 165"/><path class="motion" d="M278 85 Q308 70 333 89 M278 205 Q308 219 333 201"/></g><text class="copy" x="30" y="288">全尾快速左右摆动。运动轨迹仅为</text><text class="copy" x="30" y="316">解释符号，不代表速度或频率测量。</text></g>
+<!-- event 2 -->
+<g transform="translate(720 1365)"><rect class="panel" width="590" height="325" rx="22"/><text class="num" x="30" y="42">T-E02</text><text class="cardtitle" x="30" y="88">尾部抽动</text><text class="en" x="30" y="119">Tail twitching · EVENT</text><g transform="translate(60 130) scale(1.25)"><use href="#cat"/><path class="tail" d="M232 137 Q267 147 295 159 Q314 166 333 155"/><path class="motion" d="M310 130 l8 -10 M324 134 l10 -9 M309 176 l8 10 M325 172 l11 8"/></g><text class="copy" x="30" y="288">快速、突然的尾部动作；可能是局部</text><text class="copy" x="30" y="316">或全尾，不能一律画成尾尖抽动。</text></g>
+<!-- event 3 -->
+<g transform="translate(90 1720)"><rect class="panel" width="590" height="325" rx="22"/><text class="num" x="30" y="42">T-E03</text><text class="cardtitle" x="30" y="88">尾巴拍打</text><text class="en" x="30" y="119">Tail slapping · EVENT</text><g transform="translate(60 130) scale(1.25)"><use href="#cat"/><path class="tail" d="M232 137 Q267 163 294 196 Q312 217 333 221"/><path class="ground" d="M25 224 H350"/><path class="motion" d="M315 204 l-10 10 M334 204 v15 M350 198 l9 11"/></g><text class="copy" x="30" y="288">尾巴快速拍击地面或物体；接触关系</text><text class="copy" x="30" y="316">是关键。文献描述可见坐姿或蹲姿。</text></g>
+<!-- event 4 -->
+<g transform="translate(720 1720)"><rect class="panel" width="590" height="325" rx="22"/><text class="num" x="30" y="42">T-E04</text><text class="cardtitle" x="30" y="88">竖尾颤动</text><text class="en" x="30" y="119">Tail quiver · EVENT</text><g transform="translate(60 130) scale(1.25)"><use href="#cat"/><path class="tail" d="M232 137 Q260 115 265 84 Q269 56 265 30"/><path class="motion" d="M247 111 q-11 -7 0 -14 q11 -7 0 -14 M282 111 q11 -7 0 -14 q-11 -7 0 -14 M247 147 q-11 -7 0 -14 q11 -7 0 -14 M282 147 q11 -7 0 -14 q-11 -7 0 -14"/></g><text class="copy" x="30" y="288">竖直尾位同时出现振动；不要与</text><text class="copy" x="30" y="316">单纯竖尾混为一类，也不要擅自等同喷尿。</text></g>
+
+<rect class="dark" x="90" y="2100" width="1220" height="235" rx="24"/>
+<text class="label" x="130" y="2150" style="fill:#c4d4ce">03 / CONTEXT CHECK</text>
+<text class="whitehead" x="130" y="2200">同一条尾巴，必须放回具体情境</text>
+<text class="whitecopy" x="130" y="2245">竖尾：在猫与人接近时可见问候/亲和互动，但不能简化成“开心”。</text>
+<text class="whitecopy" x="130" y="2285">猫猫互动：耳位、身体距离和互动过程可能比单看尾巴更有解释力。</text>
+<text class="whitecopy" x="130" y="2325">运动中：尾巴也参与平衡和姿态调整，不是每个动作都在“表达情绪”。</text>
+
+<text class="label" x="90" y="2420">04 / INDIVIDUAL DIFFERENCES</text>
+<text class="section" x="90" y="2470">先天尾形，不等于当下行为</text>
+<text class="copy" x="90" y="2515">自然卷尾、短尾、尾部损伤、长毛遮挡与拍摄角度，都会改变可见轮廓。</text>
+<text class="small" x="90" y="2555">证据回指：Kappel et al. 2024（SRC-011）；Cafazzo & Natoli 2009（SRC-002）；Deputte et al. 2021（SRC-003）；Walker et al. 1998（SRC-008）；Van Belle et al. 2024（SRC-009）。</text>
+<text class="small" x="90" y="2585">所有猫体和动作线均为文献定义转译的设计示意；非实拍、测量、情绪诊断或统计结果。v0.2</text>
+</svg>
