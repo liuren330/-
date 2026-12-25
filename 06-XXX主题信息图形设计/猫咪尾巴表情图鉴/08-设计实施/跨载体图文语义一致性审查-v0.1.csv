@@ -21,4 +21,4 @@ CROSS-019,mobile03-v0.3,页底导航与安全区,needs_device_check,画布内但
 CROSS-020,matrix-v0.1,六行矩阵与STATE/EVENT标签,ai_render_checked,Actions run 51781420441；artifact 17847230856；矩阵T-S02补充行走/松弛/不僵直限定后重新渲染，六行和完整分组标签可见,真实设备与读者辨识仍待检查
 CROSS-021,matrix-v0.1,T-S02竖尾定义完整性,ai_render_checked,矩阵PNG确认“行走时尾巴垂直抬起，姿态松弛、不僵直”完整显示且未挤出单元格,与真实读者理解再复核
 CROSS-022,all-final,桌面移动端矩阵及独立资产语义一致,source_checked,六类编码名称及关键动作定义逐项比对；矩阵T-S02已按规范补齐限定,真实读者辨识与最终导出复核
-CROSS-023,independent-assets,六张独立SVG插画与说明文字不重叠,ai_render_checked,Actions run 51781420441；artifact 17847230856；六张资产均已渲染检查；统一插画组缩放至1.15并调整位置，修正底部说明文字与猫体腿部相交,后续检查缩略尺寸及目标软件字体回退\n
+CROSS-023,independent-assets,六张独立SVG插画与说明文字不重叠,ai_render_checked,Actions run 51781420441；artifact 17847230856；六张资产均已渲染检查；统一插画组缩放至1.15并调整位置，修正底部说明文字与猫体腿部相交,后续检查缩略尺寸及目标软件字体回退
