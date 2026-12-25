@@ -40,7 +40,7 @@ jobs:
             --output="$OUT/mobile-01-v0.3-cjk.png"
           rsvg-convert --format=png --width=1080 --height=1920 \
             "$ROOT/08-设计实施/猫咪尾巴信号图鉴-移动端02-动态动作-v0.6.svg" \
-            --output="$OUT/mobile-02-v0.5-cjk.png"
+            --output="$OUT/mobile-02-v0.6-cjk.png"
           rsvg-convert --format=png --width=1080 --height=1920 \
             "$ROOT/08-设计实施/猫咪尾巴信号图鉴-移动端03-情境与证据-v0.3.svg" \
             --output="$OUT/mobile-03-v0.3-cjk.png"
