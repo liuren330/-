@@ -24,12 +24,15 @@ jobs:
           sudo apt-get install -y librsvg2-bin fonts-noto-cjk fonts-noto-core
           fc-cache -f
           fc-list :lang=zh family | head -20
-      - name: Render desktop v0.7, mobile 02 v0.6, matrix and six behavior assets
+      - name: Render visual redesign v1.0, legacy comparison set, matrix and six behavior assets
         run: |
           set -euo pipefail
           ROOT='06-XXX主题信息图形设计/猫咪尾巴表情图鉴'
           OUT=/tmp/cat-tail-preview
           mkdir -p "$OUT"
+          rsvg-convert --format=png --width=1600 --height=4200 \
+            "$ROOT/08-设计实施/猫咪尾巴信号图鉴-视觉重设计-v1.0.svg" \
+            --output="$OUT/visual-redesign-v1.0-cjk.png"
           rsvg-convert --format=png --width=1400 --height=3200 \
             "$ROOT/08-设计实施/猫咪尾巴信号图鉴-信息图修订-v0.7.svg" \
             --output="$OUT/desktop-v0.7-cjk.png"
