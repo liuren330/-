@@ -1,0 +1,7 @@
+asset_id,version,canvas,tail_root_anchor,primary_visual_encoding,source_structure_check,status,manual_visual_check
+T-S01,original,720x480,"232,137",neutral_tail_curve_no_motion,passed,source_checked,tail_body_separation
+T-S02,original,720x480,"232,137",upright_tail_without_vibration,passed,source_checked,distinguish_from_T-E04_at_small_size
+T-E01,v0.2,720x480,"232,137",whole_tail_sweep_with_opposed_arrows,passed,source_checked,ghost_path_not_misread_as_second_tail
+T-E02,v0.2,720x480,"232,137",local_abrupt_motion_marks,passed,source_checked,motion_marks_near_action_region
+T-E03,v0.3,720x480,"230,150",sitting_pose_contact_point_and_impact_marks,cleaned_unused_symbol,source_checked,contact_point_meets_surface
+T-E04,original,720x480,"232,137",upright_tail_with_fine_vibration,passed,source_checked,vibration_readable_in_monochrome
