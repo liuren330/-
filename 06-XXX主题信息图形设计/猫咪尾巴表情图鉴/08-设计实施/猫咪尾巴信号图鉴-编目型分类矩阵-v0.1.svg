@@ -24,7 +24,7 @@
 <!-- row 1 -->
 <rect x="202" y="500" width="1508" height="190" class="panel"/>
 <rect x="90" y="500" width="112" height="380" rx="10" class="state"/>
-<text class="eyebrow" x="112" y="596">S</text><text class="h2" x="108" y="635">T</text><text class="small" x="108" y="663">STATE</text>
+<text class="small" x="146" y="696" text-anchor="middle">STATE</text>
 <text class="code" x="230" y="548">T-S01</text><text class="name" x="230" y="588">静息 / 中性尾位</text><text class="en" x="230" y="619">Tail in rest position</text>
 <g transform="translate(540 510) scale(.60)"><use href="#cat"/><path class="tail" d="M232 137 Q264 146 287 163 Q306 176 331 172"/><path class="ground" d="M25 222 H360"/></g>
 <text class="body" x="1000" y="562"><tspan x="1000">尾巴处于自然静息</tspan><tspan x="1000" dy="31">位置，可自然伸展</tspan><tspan x="1000" dy="31">或向下弯曲。</tspan></text>
@@ -43,7 +43,7 @@
 
 <!-- event group label -->
 <rect x="90" y="880" width="112" height="760" rx="10" class="event"/>
-<text class="eyebrow" x="112" y="1220">E</text><text class="h2" x="108" y="1259">V</text><text class="small" x="104" y="1287">EVENT</text>
+<text class="small" x="146" y="1290" text-anchor="middle">EVENT</text>
 <!-- row 3 -->
 <rect x="202" y="880" width="1508" height="190" class="panel"/>
 <text class="code" x="230" y="928">T-E01</text><text class="name" x="230" y="968">快速左右甩尾</text><text class="en" x="230" y="999">Tail whipping</text>
