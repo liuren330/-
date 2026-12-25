@@ -62,8 +62,8 @@ jobs:
           rsvg-convert --format=png --width=720 --height=480 \
             "$ROOT/06-视觉编码/T-E04-竖尾颤动.svg" \
             --output="$OUT/asset-T-E04.png"
-          rsvg-convert --format=png --width=1410 --height=700 \\
-            "$ROOT/09-最终测试与验收/读者测试刺激物-六类行为盲测-v0.1.svg" \\
+          rsvg-convert --format=png --width=1410 --height=700 \
+            "$ROOT/09-最终测试与验收/读者测试刺激物-六类行为盲测-v0.1.svg" \
             --output="$OUT/reader-blind-test-stimuli-v0.1.png"
           file "$OUT"/*.png
       - uses: actions/upload-artifact@v4
