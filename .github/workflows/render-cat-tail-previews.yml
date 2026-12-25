@@ -1,0 +1,38 @@
+name: Render cat-tail infographic previews
+
+on:
+  push:
+    paths:
+      - '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/*.svg'
+      - '.github/workflows/render-cat-tail-previews.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install SVG renderer and CJK fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin fonts-noto-cjk fonts-noto-core
+          fc-cache -f
+          fc-list :lang=zh family | head -20
+      - name: Render desktop and classification matrix
+        run: |
+          mkdir -p /tmp/cat-tail-preview
+          rsvg-convert --format=png --width=1400 --height=3200 \
+            '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/猫咪尾巴信号图鉴-信息图修订-v0.6.svg' \
+            --output=/tmp/cat-tail-preview/desktop-v0.6-cjk.png
+          rsvg-convert --format=png --width=1800 --height=2360 \
+            '06-XXX主题信息图形设计/猫咪尾巴表情图鉴/08-设计实施/猫咪尾巴信号图鉴-编目型分类矩阵-v0.1.svg' \
+            --output=/tmp/cat-tail-preview/classification-matrix-v0.1-cjk.png
+          file /tmp/cat-tail-preview/*.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cat-tail-cjk-rendered-previews
+          path: /tmp/cat-tail-preview/*.png
+          if-no-files-found: error
