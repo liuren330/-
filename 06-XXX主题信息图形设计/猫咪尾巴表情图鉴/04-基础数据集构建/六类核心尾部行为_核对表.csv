@@ -1,0 +1,7 @@
+ethogram_code,english_name,chinese_name,unit_type,observable_definition,context_or_posture,interpretation_limit,source_id
+TIR,Tail in rest position,静息尾位,状态,尾巴自然伸展且与背部延长线一致或向下弯曲且不紧绷,站立或行走,不等于放松或中性情绪,SRC-011
+TAU,Tail up,竖尾,状态,行走时尾巴松弛地垂直抬起且不僵硬,接近或跟随猫/人等互动情境,不等于所有情境都友好,SRC-011;SRC-002
+TWH,Tail whipping,尾巴甩动,事件,全尾快速从一侧向另一侧摆动,站立或行走,不直接等于愤怒或攻击,SRC-011
+TTW,Tail twitching,尾部抽动,事件,全尾或局部出现非常快速且突然的左右或上下动作,站立或行走,需与大幅甩尾和竖尾颤动区分,SRC-011
+TSL,Tail slapping,尾巴拍打,事件,坐姿或蹲姿时尾巴快速拍击地面或物体,坐姿或蹲姿,接触面是识别关键；不直接等于愤怒,SRC-011
+TVI,Tail quiver,竖尾颤动,事件,尾巴竖直抬起并发生振动,站立或行走；可见于尿液标记等情境,不能仅凭振动断定喷尿或兴奋,SRC-011
