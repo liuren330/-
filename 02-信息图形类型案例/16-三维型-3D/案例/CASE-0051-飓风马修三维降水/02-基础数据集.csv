@@ -1,0 +1,5 @@
+id,item,value,unit,group_name,source_url
+1,海地,,,,https://svs.gsfc.nasa.gov/12389
+2,佛罗里达海岸,,,,https://svs.gsfc.nasa.gov/12389
+3,观测起日,20161002,日期,,https://svs.gsfc.nasa.gov/12389
+4,观测止日,20161006,日期,,https://svs.gsfc.nasa.gov/12389

@@ -1,0 +1,7 @@
+id,item,value,unit,group_name,source_url
+1,beautiful,,,绿色,https://amueller.github.io/word_cloud/auto_examples/colored_by_group.html
+2,explicit,,,绿色,https://amueller.github.io/word_cloud/auto_examples/colored_by_group.html
+3,simple,,,绿色,https://amueller.github.io/word_cloud/auto_examples/colored_by_group.html
+4,ugly,,,红色,https://amueller.github.io/word_cloud/auto_examples/colored_by_group.html
+5,implicit,,,红色,https://amueller.github.io/word_cloud/auto_examples/colored_by_group.html
+6,complex,,,红色,https://amueller.github.io/word_cloud/auto_examples/colored_by_group.html

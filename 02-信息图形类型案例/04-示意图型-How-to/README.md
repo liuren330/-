@@ -1,11 +1,7 @@
-# 示意图型-How-to
+# 04-示意图型-How-to
 
-- [标签定义与分析方法](./00-标签说明.md)
-- [本类案例目录](./案例/README.md)
-- [全库案例索引](../案例索引.md)
+[标签说明](00-标签说明.md) · [分类目录](案例/) · [全部案例](../案例索引.md)
 
-## 当前正式替换案例
-
-- [CASE-0007｜How to Insert a Radial Arterial Line](./案例/CASE-0007-How-to-Insert-a-Radial-Arterial-Line/README.md)
-
-本类案例档案包含作品来源、A–E五维分析、CSV数据或结构索引、数据字典和图像权利记录。原图未获公开再发布许可时仅保留官方来源链接。
+- [CASE-0007 · How-to-Insert-a-Radial-Arterial-Line](案例/CASE-0007-How-to-Insert-a-Radial-Arterial-Line/)
+- [CASE-0030 · 飞镖纸飞机折法](案例/CASE-0030-飞镖纸飞机折法/)
+- [CASE-0031 · 纸鹤折叠示意](案例/CASE-0031-纸鹤折叠示意/)

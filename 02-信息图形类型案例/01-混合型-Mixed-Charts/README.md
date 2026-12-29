@@ -1,11 +1,7 @@
-# 混合型-Mixed-Charts
+# 01-混合型-Mixed-Charts
 
-- [标签定义与分析方法](./00-标签说明.md)
-- [本类案例目录](./案例/README.md)
-- [全库案例索引](../案例索引.md)
+[标签说明](00-标签说明.md) · [分类目录](案例/) · [全部案例](../案例索引.md)
 
-## 当前正式替换案例
-
-- [CASE-0004｜Plastic Pollution](./案例/CASE-0004-Plastic-Pollution-Data-Visualization/README.md)
-
-本类案例档案包含作品来源、A–E五维分析、CSV数据或结构索引、数据字典和图像权利记录。原图未获公开再发布许可时仅保留官方来源链接。
+- [CASE-0004 · Plastic-Pollution-Data-Visualization](案例/CASE-0004-Plastic-Pollution-Data-Visualization/)
+- [CASE-0025 · 全球能源消费与碳排放](案例/CASE-0025-全球能源消费与碳排放/)
+- [CASE-0026 · SOHO 三十年观测成果](案例/CASE-0026-SOHO 三十年观测成果/)

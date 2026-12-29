@@ -1,11 +1,7 @@
-# 视觉简历-Visual-Resume
+# 13-视觉简历-Visual-Resume
 
-- [标签定义与分析方法](./00-标签说明.md)
-- [本类案例目录](./案例/README.md)
-- [全库案例索引](../案例索引.md)
+[标签说明](00-标签说明.md) · [分类目录](案例/) · [全部案例](../案例索引.md)
 
-## 当前正式替换案例
-
-- [CASE-0016｜Infographic Resume](./案例/CASE-0016-Infographic-Resume/README.md)
-
-本类案例档案包含作品来源、A–E五维分析、CSV数据或结构索引、数据字典和图像权利记录。原图未获公开再发布许可时仅保留官方来源链接。
+- [CASE-0016 · Infographic-Resume](案例/CASE-0016-Infographic-Resume/)
+- [CASE-0044 · 技能和工作的关联履历](案例/CASE-0044-技能和工作的关联履历/)
+- [CASE-0045 · 双轨时间履历](案例/CASE-0045-双轨时间履历/)

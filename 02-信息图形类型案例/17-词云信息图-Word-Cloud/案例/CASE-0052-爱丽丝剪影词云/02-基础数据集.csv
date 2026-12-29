@@ -1,0 +1,5 @@
+id,item,value,unit,group_name,source_url
+1,alice.txt,,,,https://amueller.github.io/word_cloud/auto_examples/masked.html
+2,白色背景,,,,https://amueller.github.io/word_cloud/auto_examples/masked.html
+3,词数上限,2000,词,,https://amueller.github.io/word_cloud/auto_examples/masked.html
+4,爱丽丝轮廓蒙版,,,,https://amueller.github.io/word_cloud/auto_examples/masked.html

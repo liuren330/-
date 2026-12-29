@@ -1,6 +1,6 @@
 # ISOTYPE｜专项案例研究目录
 
-本目录首批建立5件有可核验历史来源的案例。它们均有明确的ISOTYPE历史档案或由International Foundation for Visual Education制作的项目证据，不以“使用了扁平图标”作为判定依据。
+共 16 件独立作品。首批建立5件有可核验历史来源的案例。它们均有明确的ISOTYPE历史档案或由International Foundation for Visual Education制作的项目证据，不以“使用了扁平图标”作为判定依据。
 
 ## 首批正式案例
 
@@ -33,7 +33,7 @@
 后续新增案例使用[ISOTYPE专项案例拆解模板](./案例拆解模板.md)，在独立CASE目录内平铺保存概览与馆藏来源、信息转译与基础逻辑、图符词汇与造型语法、图符语义字典；定量作品另建统计数据与单位换算文件。**本规范升级不迁移、不重命名、不改写上述五件既有案例。**
 
 
-## 新增正式案例索引（CASE-0006—CASE-0010）
+## 新增正式案例索引（CASE-0006—CASE-0016）
 
 | CASE | 作品 | 核实信息 | 档案 |
 |---|---|---|---|
@@ -42,8 +42,9 @@
 | CASE-0008 | Powers of the Earth | 图表23；每个人形图符代表2500万人 | [档案](./CASE-0008-GW-Chart-23-Powers-of-the-Earth/README.md) |
 | CASE-0009 | Import trade to west and central Europe | 图表32；标题已核实，逐项数据待原图转录 | [档案](./CASE-0009-GW-Chart-32-Import-Trade/README.md) |
 | CASE-0010 | Strikes and lockouts | 图表88；每个拳头图符代表损失的1000万个工作日 | [档案](./CASE-0010-Gesellschaft-und-Wirtschaft-Chart-88-Strikes-and-Lockouts/README.md) |
-
-另有Chart 57 “Development of the railways”，每段代表50,000公里铁路轨道，因仓库既有目录误用CASE-0009编号，已建立唯一编号 **CASE-0011** 的规范档案：[CASE-0011档案](./CASE-0011-Gesellschaft-und-Wirtschaft-Chart-57-Railways/README.md)。旧的重复目录保留原状以避免破坏历史引用，不计为独立案例。
-
-### 重复目录说明
-CASE-0006至0008的长名称目录与短名称目录记录的是相同图表13、21、23；CASE-0009的Chart 57目录与Chart 32目录是不同作品但旧编号冲突。索引统一指向规范目录，旧目录不删除、不覆盖。
+| CASE-0011 | Development of the railways | 图 57，每段 50,000 千米 | [档案](./CASE-0011-Gesellschaft-und-Wirtschaft-Chart-57-Railways/README.md) |
+| CASE-0012 | 欧洲能源构成 | 图 51，煤电、油电、水电、未开发水能 | [档案](./CASE-0012-GW-Chart-51-欧洲能源构成/) |
+| CASE-0013 | 商船动力结构 | 图 54，燃油蒸汽船及机动船、燃煤蒸汽船、帆船 | [档案](./CASE-0013-GW-Chart-54-商船动力结构/) |
+| CASE-0014 | 世界商船队规模 | 图 55，商船队容量 | [档案](./CASE-0014-GW-Chart-55-世界商船队规模/) |
+| CASE-0015 | 罗马人口 | 图 70，居民 | [档案](./CASE-0015-GW-Chart-70-罗马人口/) |
+| CASE-0016 | 婴儿死亡与人均收入 | 图 92，每十名出生婴儿中一岁内死亡、年人均收入 | [档案](./CASE-0016-GW-Chart-92-婴儿死亡与人均收入/) |

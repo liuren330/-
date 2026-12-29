@@ -1,7 +1,7 @@
-# 单一图表型-Single-Chart｜案例目录
+# 10-单一图表型-Single-Chart · 3 件
 
-## 当前正式案例
+- [CASE-0013 · Radiation-Dosage-Chart](./CASE-0013-Radiation-Dosage-Chart/)
+- [CASE-0022 · IUPAC-Periodic-Table](./CASE-0022-IUPAC-Periodic-Table/)
+- [CASE-0039 · 全球出生时预期寿命](./CASE-0039-全球出生时预期寿命/)
 
-- [CASE-0013｜Radiation Dosage Chart](./CASE-0013-Radiation-Dosage-Chart/README.md)
-
-每个案例目录包含作品元数据、A–E五维分析、CSV基础数据或结构索引、数据字典、原图来源与权利说明。未取得公开再发布许可的第三方原图仅保留来源链接。
+[标签说明](../00-标签说明.md) · [全部案例](../../案例索引.md)

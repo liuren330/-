@@ -1,7 +1,7 @@
-# 图片式-Photo-graphic｜案例目录
+# 08-图片式-Photo-graphic · 3 件
 
-## 当前正式案例
+- [CASE-0011 · Drowning-in-Plastic-Reuters-Graphics](./CASE-0011-Drowning-in-Plastic-Reuters-Graphics/)
+- [CASE-0036 · 弗拉毛罗月面足迹](./CASE-0036-弗拉毛罗月面足迹/)
+- [CASE-0037 · 冥王星冰山近照](./CASE-0037-冥王星冰山近照/)
 
-- [CASE-0011｜Drowning in Plastic](./CASE-0011-Drowning-in-Plastic-Reuters-Graphics/README.md)
-
-每个案例目录包含作品元数据、A–E五维分析、CSV基础数据或结构索引、数据字典、原图来源与权利说明。未取得公开再发布许可的第三方原图仅保留来源链接。
+[标签说明](../00-标签说明.md) · [全部案例](../../案例索引.md)

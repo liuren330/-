@@ -1,7 +1,7 @@
-# 层级表现型-Hierarchical｜案例目录
+# 09-层级表现型-Hierarchical · 3 件
 
-## 当前正式案例
+- [CASE-0012 · Taxonomy-of-Possible-Factors](./CASE-0012-Taxonomy-of-Possible-Factors/)
+- [CASE-0021 · Open-Tree-of-Life](./CASE-0021-Open-Tree-of-Life/)
+- [CASE-0038 · Flare 矩形树图](./CASE-0038-Flare 矩形树图/)
 
-- [CASE-0012｜Taxonomy of Possible Factors](./CASE-0012-Taxonomy-of-Possible-Factors/README.md)
-
-每个案例目录包含作品元数据、A–E五维分析、CSV基础数据或结构索引、数据字典、原图来源与权利说明。未取得公开再发布许可的第三方原图仅保留来源链接。
+[标签说明](../00-标签说明.md) · [全部案例](../../案例索引.md)

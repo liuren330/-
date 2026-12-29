@@ -1,0 +1,4 @@
+id,item,value,unit,group_name,source_url
+1,世界,,,,https://ourworldindata.org/grapher/life-expectancy?focus=~OWID_WRL
+2,年份,,,,https://ourworldindata.org/grapher/life-expectancy?focus=~OWID_WRL
+3,时期出生时预期寿命,,,,https://ourworldindata.org/grapher/life-expectancy?focus=~OWID_WRL

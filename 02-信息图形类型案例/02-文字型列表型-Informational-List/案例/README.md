@@ -1,7 +1,7 @@
-# 文字型列表型-Informational-List｜案例目录
+# 02-文字型列表型-Informational-List · 3 件
 
-## 当前正式案例
+- [CASE-0005 · Top-10-List-Infographic-Arielle-Agee](./CASE-0005-Top-10-List-Infographic-Arielle-Agee/)
+- [CASE-0027 · 为健康星球采取行动](./CASE-0027-为健康星球采取行动/)
+- [CASE-0028 · 可持续发展目标图标表](./CASE-0028-可持续发展目标图标表/)
 
-- [CASE-0005｜Top 10 List](./CASE-0005-Top-10-List-Infographic-Arielle-Agee/README.md)
-
-每个案例目录包含作品元数据、A–E五维分析、CSV基础数据或结构索引、数据字典、原图来源与权利说明。未取得公开再发布许可的第三方原图仅保留来源链接。
+[标签说明](../00-标签说明.md) · [全部案例](../../案例索引.md)
