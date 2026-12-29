@@ -1,0 +1,7 @@
+﻿代码,名称,英文名,类型,尾位条件,范围要求,运动特征,要求拍击接触,解释边界,来源ID,表1条号
+TIR,静息尾位,Tail in rest position,State,水平或下弯,无要求,不适用,否,不要据此断定放松,SRC-011,5
+TAU,竖尾,Tail up,State,竖直,无要求,不适用,否,抬起还不等于亲近,SRC-011,6
+TWH,整尾甩动,Tail whipping,Event,不限,整尾,快速侧摆,否,摆幅不是情绪量表,SRC-011,7
+TTW,尾部抽动,Tail twitching,Event,不限,不限定,突然抽动,否,并非只在尾尖发生,SRC-011,8
+TSL,尾巴拍打,Tail slapping,Event,向接触面,尾部,快速拍击,是,接触物也可以是家具,SRC-011,9
+TVI,竖尾颤动,Tail quiver,Event,竖直,尾部,抬起时振动,否,不能单凭此动作认定标记行为,SRC-011,10
