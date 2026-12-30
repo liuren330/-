@@ -1,0 +1,9 @@
+﻿word_id,word,hex,red,green,blue,ink_width_px,ink_height_px,contrast_black
+W01,better,#00C300,0,195,0,320,73,8.81
+W02,although,#BDBDBD,189,189,189,299,66,11.18
+W03,never,#E8E8E8,232,232,232,182,37,17.14
+W04,one,#00E300,0,227,0,108,38,11.99
+W06,complex,#CE0000,206,0,0,176,46,3.62
+W07,special,#C70000,199,0,0,157,38,3.43
+W12,now,#00B700,0,183,0,57,17,7.77
+W05,idea,#878787,135,135,135,136,47,5.85

@@ -2,6 +2,6 @@
 
 - [CASE-0003 · Context-Preserving-Dynamic-Word-Cloud](./CASE-0003-Context-Preserving-Dynamic-Word-Cloud/)
 - [CASE-0052 · 爱丽丝剪影词云](./CASE-0052-爱丽丝剪影词云/)
-- [CASE-0053 · Python 之禅分组词云](./CASE-0053-Python 之禅分组词云/)
+- [17-CASE-0053 · Python 之禅分组词云（刘韧平时作业）](./3230608210-刘韧-Python之禅分组词云/00-案例概览与原图来源.md)
 
 [标签说明](../00-标签说明.md) · [全部案例](../../案例索引.md)
